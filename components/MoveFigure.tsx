@@ -480,6 +480,19 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'bicycle':
+      return (
+        <>
+          <ellipse cx="72" cy="122" rx="15" ry="5" transform="rotate(12 72 122)" {...m} />
+          <g {...LINE}>
+            <polyline points="52,116 92,128" />
+            <polyline points="92,128 80,104 98,98" />
+            <polyline points="92,128 130,122 152,118" />
+            <polyline points="54,116 64,102 46,104" />
+            <circle cx="42" cy="114" r="8" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -517,6 +530,7 @@ export const FIGURE_NAMES = [
   'leg-curl',
   'lat-pulldown',
   'stair-stepper',
+  'bicycle',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
