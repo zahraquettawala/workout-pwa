@@ -1,48 +1,43 @@
 {
-  "date": "2026-11-24",
-  "title": "Tuesday afternoon legs",
-  "subtitle": "~32 min · at home · 15 lb dumbbells + mat",
-  "feeling": "Simple and steady: one round of 6 moves, repeat it. Short cues, no thinking.",
-  "note": "Keep water close and sip between rounds. If you feel dizzy at all, stop and sit down. 2 rounds is still a great workout. No jumping needed today.",
+  "date": "2026-12-06",
+  "title": "Sunday gym power hour",
+  "subtitle": "~45 min · Lifetime · machines + dumbbells",
+  "feeling": "Strong and focused. Heavier weights, shorter rests, one machine at a time.",
+  "note": "Pick a weight where the last 2 reps of each set are hard but your form stays clean. Rest about 45 sec between sets. Sip water between machines. Keep the leg curl light, your hamstring comes first.",
   "sections": [
     {
-      "label": "1 · Warm-up · 4 min",
+      "label": "1 · Warm-up run · 5 min",
       "color": "sage",
       "items": [
-        { "id": "tue2-march", "name": "March in place", "detail": "1 min", "cue": "Easy, swing your arms.", "figure": "march", "durationSec": 60 },
-        { "id": "tue2-leg-swings", "name": "Leg swings", "detail": "1 min", "cue": "Hold a wall, 10 each leg. Gentle.", "figure": "stretch", "durationSec": 60 },
-        { "id": "tue2-bw-bridge", "name": "Glute bridges, no weight", "detail": "1 min", "cue": "Squeeze at the top.", "figure": "glute-bridge", "durationSec": 60 },
-        { "id": "tue2-bw-squat", "name": "Squats, no weight", "detail": "1 min", "cue": "Slow and easy.", "figure": "goblet-squat", "durationSec": 60 }
+        { "id": "sun6-run", "name": "Treadmill run", "detail": "5 min, easy to moderate", "cue": "Start easy, build to a comfy steady pace.", "figure": "run", "durationSec": 300 }
       ]
     },
     {
-      "label": "2 · The circuit · 3-4 rounds · ~20 min",
+      "label": "2 · Machines · one at a time · ~30 min",
       "color": "accent",
-      "instructions": "Do the 6 moves in order, rest 1 min, repeat. Aim for 3, add a 4th if you feel good. Tap a move after your last round.",
+      "instructions": "Finish all sets on one machine before moving on. 4 sets of 10-12, about 45 sec rest. Tap a move when its sets are done.",
       "items": [
-        { "id": "tue2-goblet-squat", "name": "Goblet squat", "detail": "12 reps · one 15 lb", "cue": "Weight at chest, sit back.", "figure": "goblet-squat" },
-        { "id": "tue2-reverse-lunge", "name": "Reverse lunge", "detail": "10 reps, alternating · 15 lb each hand", "cue": "Step back, push through the front heel.", "figure": "reverse-lunge" },
-        { "id": "tue2-rdl", "name": "Romanian deadlift", "detail": "12 reps · 15 lb each hand", "cue": "Slow, hips back, stop at a light stretch.", "figure": "rdl" },
-        { "id": "tue2-glute-bridge", "name": "Weighted glute bridge", "detail": "15 reps · one 15 lb on hips", "cue": "Squeeze hard at the top.", "figure": "glute-bridge" },
-        { "id": "tue2-sumo-squat", "name": "Sumo squat", "detail": "12 reps · one 15 lb", "cue": "Wide feet, toes out.", "figure": "sumo-squat" },
-        { "id": "tue2-fast-march", "name": "Fast march", "detail": "1 min", "cue": "Knees high, pump your arms. Then rest 1 min.", "figure": "march", "durationSec": 60 }
+        { "id": "sun6-leg-press", "name": "Leg press", "detail": "4 × 10-12 · heavy (lb)", "cue": "Feet hip-width, press through heels, don't lock knees.", "figure": "leg-press" },
+        { "id": "sun6-lat-pulldown", "name": "Lat pulldown", "detail": "4 × 10-12 · heavy (lb)", "cue": "Pull the bar to your upper chest, elbows down and back.", "figure": "lat-pulldown" },
+        { "id": "sun6-chest-press", "name": "Chest press", "detail": "4 × 10-12 · heavy (lb)", "cue": "Handles at chest height, push out strong, slow back.", "figure": "chest-press" },
+        { "id": "sun6-seated-row", "name": "Seated cable row", "detail": "4 × 10-12 · heavy (lb)", "cue": "Tall chest, squeeze shoulder blades together.", "figure": "seated-row" },
+        { "id": "sun6-leg-curl", "name": "Leg curl", "detail": "3 × 12 · light (lb)", "cue": "Smooth and slow. Stop if the hamstring pulls.", "figure": "leg-curl" },
+        { "id": "sun6-goblet-squat", "name": "Dumbbell goblet squat", "detail": "3 × 12 · one 20-25 lb", "cue": "Weight at chest, sit deep, drive up fast.", "figure": "goblet-squat" }
       ]
     },
     {
-      "label": "3 · Core · 5 min",
+      "label": "3 · Stair stepper finisher · 6 min",
       "color": "mauve",
-      "instructions": "2 rounds, slow and controlled.",
+      "instructions": "3 rounds: 1 min hard, 1 min easy. The timer counts it for you.",
       "items": [
-        { "id": "tue2-dead-bug", "name": "Dead bug", "detail": "10 reps, alternating", "cue": "Low back pressed down.", "figure": "dead-bug" },
-        { "id": "tue2-side-plank", "name": "Side plank on your hand", "detail": "20 sec each side", "cue": "Drop the bottom knee if needed.", "figure": "side-plank" },
-        { "id": "tue2-bird-dog", "name": "Bird dog", "detail": "8 each side", "cue": "Opposite arm and leg, hips level.", "figure": "bird-dog" }
+        { "id": "sun6-stepper", "name": "Stair stepper intervals", "detail": "1 min hard / 1 min easy × 3", "cue": "Light hands on the rail, stand tall.", "figure": "stair-stepper", "intervals": { "workSec": 60, "restSec": 60, "rounds": 3, "workLabel": "Hard", "restLabel": "Easy" } }
       ]
     },
     {
       "label": "4 · Stretch · 3 min",
       "color": "neutral",
       "items": [
-        { "id": "tue2-stretch", "name": "Hamstring, hip and quad stretch", "detail": "3 min", "cue": "30 sec per stretch, per side. Breathe.", "figure": "stretch", "durationSec": 180 }
+        { "id": "sun6-stretch", "name": "Hamstring, hip, chest and lat stretch", "detail": "3 min", "cue": "30 sec per stretch. Breathe slow.", "figure": "stretch", "durationSec": 180 }
       ]
     }
   ]

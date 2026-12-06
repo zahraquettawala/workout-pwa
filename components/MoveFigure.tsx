@@ -375,6 +375,111 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'leg-press':
+      return (
+        <>
+          <polygon points="26,92 34,86 74,124 66,130" {...FURN} />
+          <line x1="50" y1="112" x2="50" y2="135" {...LEG} />
+          <line x1="70" y1="128" x2="70" y2="135" {...LEG} />
+          <rect x="128" y="78" width="7" height="42" transform="rotate(-30 131 99)" {...FURN} />
+          <line x1="138" y1="96" x2="160" y2="70" {...LEG} />
+          <ellipse cx="86" cy="106" rx="18" ry="7" transform="rotate(-38 86 106)" {...m} />
+          <g {...LINE}>
+            <polyline points="70,118 40,88" />
+            <polyline points="70,118 100,92 128,104" />
+            <polyline points="44,92 58,108 66,110" />
+            <circle cx="33" cy="80" r="8" />
+          </g>
+        </>
+      );
+    case 'seated-row':
+      return (
+        <>
+          <rect x="30" y="112" width="42" height="6" {...FURN} />
+          <line x1="36" y1="118" x2="36" y2="135" {...LEG} />
+          <line x1="66" y1="118" x2="66" y2="135" {...LEG} />
+          <rect x="120" y="94" width="6" height="26" {...FURN} />
+          <rect x="156" y="56" width="8" height="79" {...FURN} />
+          <line x1="68" y1="94" x2="156" y2="94" stroke="var(--text-muted)" strokeWidth="1.5" />
+          <ellipse cx="54" cy="84" rx="7" ry="14" {...m} />
+          <g {...LINE}>
+            <polyline points="54,110 58,70" />
+            <polyline points="54,110 90,98 118,110" />
+            <polyline points="58,72 42,88 66,94" />
+            <circle cx="60" cy="58" r="8" />
+          </g>
+          <rect x="66" y="90" width="6" height="9" rx="2" {...BELL} />
+        </>
+      );
+    case 'chest-press':
+      return (
+        <>
+          <rect x="38" y="58" width="6" height="54" {...FURN} />
+          <rect x="38" y="108" width="46" height="6" {...FURN} />
+          <line x1="60" y1="114" x2="60" y2="135" {...LEG} />
+          <ellipse cx="64" cy="74" rx="10" ry="6" {...m} />
+          <g {...LINE}>
+            <polyline points="52,104 54,64" />
+            <polyline points="52,104 86,104 88,133 98,133" />
+            <polyline points="54,66 72,74 96,70" />
+            <circle cx="56" cy="51" r="8" />
+          </g>
+          <rect x="96" y="62" width="7" height="16" rx="2" {...BELL} />
+          <line x1="103" y1="70" x2="130" y2="70" {...LEG} />
+          <line x1="130" y1="50" x2="130" y2="135" {...LEG} />
+        </>
+      );
+    case 'leg-curl':
+      return (
+        <>
+          <rect x="26" y="108" width="108" height="6" {...FURN} />
+          <line x1="34" y1="114" x2="34" y2="135" {...LEG} />
+          <line x1="126" y1="114" x2="126" y2="135" {...LEG} />
+          <ellipse cx="114" cy="101" rx="14" ry="5" {...m} />
+          <g {...LINE}>
+            <polyline points="48,102 96,102 128,103 142,80" />
+            <polyline points="50,103 44,112" />
+            <circle cx="36" cy="98" r="8" />
+          </g>
+          <circle cx="144" cy="76" r="6" {...FURN} />
+        </>
+      );
+    case 'lat-pulldown':
+      return (
+        <>
+          <line x1="87" y1="26" x2="87" y2="36" stroke="var(--text-muted)" strokeWidth="1.5" />
+          <rect x="44" y="34" width="86" height="5" rx="2" {...BELL} />
+          <rect x="64" y="100" width="46" height="6" {...FURN} />
+          <ellipse cx="78" cy="80" rx="6" ry="12" transform="rotate(12 78 80)" {...m} />
+          <ellipse cx="96" cy="80" rx="6" ry="12" transform="rotate(-12 96 80)" {...m} />
+          <g {...LINE}>
+            <polyline points="87,60 87,98" />
+            <polyline points="72,64 102,64" />
+            <polyline points="72,64 58,58 56,38" />
+            <polyline points="102,64 116,58 118,38" />
+            <polyline points="80,100 76,133" />
+            <polyline points="94,100 98,133" />
+            <circle cx="87" cy="50" r="8" />
+          </g>
+        </>
+      );
+    case 'stair-stepper':
+      return (
+        <>
+          <rect x="66" y="122" width="32" height="6" {...FURN} />
+          <rect x="96" y="108" width="32" height="6" {...FURN} />
+          <line x1="140" y1="68" x2="140" y2="135" {...LEG} />
+          <line x1="118" y1="70" x2="140" y2="70" {...LEG} />
+          <ellipse cx="100" cy="96" rx="12" ry="5" transform="rotate(40 100 96)" {...m} />
+          <g {...LINE}>
+            <polyline points="90,54 92,90" />
+            <polyline points="92,90 108,96 112,108" />
+            <polyline points="92,90 88,110 82,122" />
+            <polyline points="90,56 104,66 118,70" />
+            <circle cx="89" cy="42" r="8" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -406,6 +511,12 @@ export const FIGURE_NAMES = [
   'reverse-lunge',
   'sumo-squat',
   'skater',
+  'leg-press',
+  'seated-row',
+  'chest-press',
+  'leg-curl',
+  'lat-pulldown',
+  'stair-stepper',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
