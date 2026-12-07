@@ -1,45 +1,36 @@
 {
-  "date": "2026-12-06",
-  "title": "Sunday gym power hour",
-  "subtitle": "Trimmed to fit before you head out · Lifetime",
-  "feeling": "Strong and focused. One machine at a time, heavy enough that the last 2 reps are hard.",
-  "note": "Rest about 45 sec between sets. Sip water between machines. Safe travels!",
+  "date": "2026-12-07",
+  "title": "Monday easy jog",
+  "subtitle": "30 min steady + a short stretch · at home or outside",
+  "feeling": "Relaxed and easy. A pace where you could chat the whole way.",
+  "note": "No intervals tonight, just settle in and enjoy it. Yesterday was a big gym day, so this one is about loosening up. If anything pinches or your pelvis feels off, slow to a walk. That still counts.",
   "sections": [
     {
-      "label": "1 · Cardio · already done ✓",
+      "label": "1 · Warm-up · 3 min",
       "color": "sage",
-      "instructions": "Nice work! Tap these off.",
+      "instructions": "Easy walk to get the legs going.",
       "items": [
-        { "id": "sun6b-run", "name": "Treadmill jog", "detail": "5 min · done", "cue": "Warm-up complete.", "figure": "run" },
-        { "id": "sun6b-stepper", "name": "Stair stepper", "detail": "6 min at level 10 · done", "cue": "Great push.", "figure": "stair-stepper" }
+        { "id": "mon7-walk-in", "name": "Brisk walk", "detail": "3 min", "cue": "Loose shoulders, swing the arms.", "figure": "walk", "durationSec": 180 }
       ]
     },
     {
-      "label": "2 · Machines · one at a time",
+      "label": "2 · Easy jog · 30 min",
       "color": "accent",
-      "instructions": "Finish all sets on one machine before moving on. About 45 sec rest. Tap a move when its sets are done.",
+      "instructions": "One steady pace the whole way. If you can talk in full sentences, it's right.",
       "items": [
-        { "id": "sun6b-leg-press", "name": "Leg press", "detail": "3 × 10-12 · heavy (lb)", "cue": "Press through heels, don't lock knees.", "figure": "leg-press" },
-        { "id": "sun6b-lat-pulldown", "name": "Lat pulldown", "detail": "3 × 10-12 · heavy (lb)", "cue": "Bar to upper chest, elbows down and back.", "figure": "lat-pulldown" },
-        { "id": "sun6b-chest-press", "name": "Chest press", "detail": "3 × 10-12 · heavy (lb)", "cue": "Push out strong, slow back.", "figure": "chest-press" },
-        { "id": "sun6b-seated-row", "name": "Seated cable row", "detail": "2 × 10-12 · heavy (lb)", "cue": "Tall chest, squeeze shoulder blades.", "figure": "seated-row" }
+        { "id": "mon7-jog", "name": "Steady conversational jog", "detail": "30 min", "cue": "Short quick steps, relaxed breathing. Slow down anytime.", "figure": "run", "durationSec": 1800 }
       ]
     },
     {
-      "label": "3 · Abs · 2 rounds",
+      "label": "3 · Cool-down · ~6 min",
       "color": "mauve",
-      "instructions": "Do all 3, then repeat once.",
+      "instructions": "Walk it out, then stretch. Hold each one and breathe.",
       "items": [
-        { "id": "sun6b-dead-bug", "name": "Dead bug", "detail": "12 per side", "cue": "Low back pressed down.", "figure": "dead-bug" },
-        { "id": "sun6b-bicycle", "name": "Bicycle crunches", "detail": "20 total", "cue": "Slow, elbow toward the opposite knee.", "figure": "bicycle" },
-        { "id": "sun6b-side-plank", "name": "Side plank on your hand", "detail": "20 sec each side", "cue": "Hips high, drop the bottom knee if needed.", "figure": "side-plank" }
-      ]
-    },
-    {
-      "label": "4 · Stretch · 1 min",
-      "color": "neutral",
-      "items": [
-        { "id": "sun6b-stretch", "name": "Quick stretch", "detail": "1 min", "cue": "Hamstrings, chest and lats. Breathe.", "figure": "stretch", "durationSec": 60 }
+        { "id": "mon7-walk-out", "name": "Easy walk", "detail": "2 min", "cue": "Let your breathing settle.", "figure": "walk", "durationSec": 120 },
+        { "id": "mon7-hamstring", "name": "Seated hamstring stretch", "detail": "45 sec each leg", "cue": "Hinge from the hips, soft knee. Gentle, no bouncing.", "figure": "stretch" },
+        { "id": "mon7-hip-flexor", "name": "Kneeling hip flexor stretch", "detail": "30 sec each side", "cue": "Tuck the hips under, squeeze the back glute.", "figure": "hip-flexor-stretch" },
+        { "id": "mon7-calf", "name": "Wall calf stretch", "detail": "30 sec each side", "cue": "Back heel down, lean into the wall.", "figure": "calf-stretch" },
+        { "id": "mon7-bird-dog", "name": "Bird-dog", "detail": "6 slow reps each side", "cue": "Reach long, keep hips level.", "figure": "bird-dog" }
       ]
     }
   ]

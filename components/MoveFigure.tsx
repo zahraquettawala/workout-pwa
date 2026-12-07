@@ -493,6 +493,47 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'walk':
+      return (
+        <>
+          <ellipse cx="88" cy="98" rx="12" ry="6" {...m} />
+          <g {...LINE}>
+            <polyline points="88,58 87,96" />
+            <polyline points="87,96 100,114 108,133" />
+            <polyline points="87,96 78,116 68,131" />
+            <polyline points="88,64 98,82 104,92" />
+            <polyline points="88,64 78,80 72,90" />
+            <circle cx="89" cy="46" r="8" />
+          </g>
+        </>
+      );
+    case 'hip-flexor-stretch':
+      return (
+        <>
+          <ellipse cx="80" cy="108" rx="14" ry="6" transform="rotate(30 80 108)" {...m} />
+          <g {...LINE}>
+            <polyline points="88,100 118,100 120,133" />
+            <polyline points="88,100 66,133 40,133" />
+            <polyline points="88,100 90,62" />
+            <polyline points="90,66 106,84 116,96" />
+            <circle cx="91" cy="50" r="8" />
+          </g>
+        </>
+      );
+    case 'calf-stretch':
+      return (
+        <>
+          <rect x="150" y="30" width="8" height="105" rx="1" {...FURN} />
+          <ellipse cx="66" cy="120" rx="12" ry="5" transform="rotate(-38 66 120)" {...m} />
+          <g {...LINE}>
+            <polyline points="92,96 50,133 42,133" />
+            <polyline points="92,96 122,110 120,133 130,133" />
+            <polyline points="92,96 118,64" />
+            <polyline points="116,68 134,62 147,60" />
+            <circle cx="126" cy="54" r="8" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -531,6 +572,9 @@ export const FIGURE_NAMES = [
   'lat-pulldown',
   'stair-stepper',
   'bicycle',
+  'walk',
+  'hip-flexor-stretch',
+  'calf-stretch',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
