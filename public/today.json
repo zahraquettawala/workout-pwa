@@ -1,36 +1,28 @@
 {
-  "date": "2026-12-07",
-  "title": "Monday easy jog",
-  "subtitle": "30 min steady + a short stretch · at home or outside",
-  "feeling": "Relaxed and easy. A pace where you could chat the whole way.",
-  "note": "No intervals tonight, just settle in and enjoy it. Yesterday was a big gym day, so this one is about loosening up. If anything pinches or your pelvis feels off, slow to a walk. That still counts.",
+  "date": "2026-12-08",
+  "title": "Tuesday quick arms",
+  "subtitle": "10 min · one 10 lb pair · standing, knee-friendly",
+  "feeling": "Quick and steady. Get in, feel strong, get out the door.",
+  "note": "Your knee gets a rest today: no jumping, squats or lunges. Stand tall, soft knees. If your knee is sore afterward, ice it for 10-15 min before you head out. Safe travels!",
   "sections": [
     {
-      "label": "1 · Warm-up · 3 min",
-      "color": "sage",
-      "instructions": "Easy walk to get the legs going.",
-      "items": [
-        { "id": "mon7-walk-in", "name": "Brisk walk", "detail": "3 min", "cue": "Loose shoulders, swing the arms.", "figure": "walk", "durationSec": 180 }
-      ]
-    },
-    {
-      "label": "2 · Easy jog · 30 min",
+      "label": "1 · Arms round · 3 rounds, ~8 min",
       "color": "accent",
-      "instructions": "One steady pace the whole way. If you can talk in full sentences, it's right.",
+      "instructions": "10 lb dumbbells for everything. Do all 4 moves, rest 20 sec, repeat 3 times. Drop to 5 lb if form slips.",
       "items": [
-        { "id": "mon7-jog", "name": "Steady conversational jog", "detail": "30 min", "cue": "Short quick steps, relaxed breathing. Slow down anytime.", "figure": "run", "durationSec": 1800 }
+        { "id": "tue8-curl", "name": "Bicep curl", "detail": "10 lb · 12 reps", "cue": "Elbows pinned, slow down.", "figure": "bicep-curl" },
+        { "id": "tue8-press", "name": "Shoulder press", "detail": "10 lb · 10 reps", "cue": "Ribs down, press up.", "figure": "shoulder-press" },
+        { "id": "tue8-row", "name": "Bent-over row", "detail": "10 lb · 12 reps", "cue": "Hinge, squeeze shoulder blades. Lean on a counter if you like.", "figure": "row" },
+        { "id": "tue8-tricep", "name": "Overhead tricep extension", "detail": "one 10 lb · 12 reps", "cue": "Both hands on one bell, elbows by ears.", "figure": "overhead-tricep" }
       ]
     },
     {
-      "label": "3 · Cool-down · ~6 min",
+      "label": "2 · Knee-friendly stretch · 2 min",
       "color": "mauve",
-      "instructions": "Walk it out, then stretch. Hold each one and breathe.",
+      "instructions": "Ease in, breathe, no bouncing.",
       "items": [
-        { "id": "mon7-walk-out", "name": "Easy walk", "detail": "2 min", "cue": "Let your breathing settle.", "figure": "walk", "durationSec": 120 },
-        { "id": "mon7-hamstring", "name": "Seated hamstring stretch", "detail": "45 sec each leg", "cue": "Hinge from the hips, soft knee. Gentle, no bouncing.", "figure": "stretch" },
-        { "id": "mon7-hip-flexor", "name": "Kneeling hip flexor stretch", "detail": "30 sec each side", "cue": "Tuck the hips under, squeeze the back glute.", "figure": "hip-flexor-stretch" },
-        { "id": "mon7-calf", "name": "Wall calf stretch", "detail": "30 sec each side", "cue": "Back heel down, lean into the wall.", "figure": "calf-stretch" },
-        { "id": "mon7-bird-dog", "name": "Bird-dog", "detail": "6 slow reps each side", "cue": "Reach long, keep hips level.", "figure": "bird-dog" }
+        { "id": "tue8-quad", "name": "Lying side quad stretch", "detail": "30 sec each leg", "cue": "Lie on your side, heel toward glute, hips forward. Gentle on the knee.", "figure": "quad-stretch" },
+        { "id": "tue8-hamstring", "name": "Seated hamstring stretch", "detail": "30 sec each leg", "cue": "Hinge from hips, soft knee.", "figure": "stretch" }
       ]
     }
   ]

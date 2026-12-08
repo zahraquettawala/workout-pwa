@@ -534,6 +534,49 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'bicep-curl':
+      return (
+        <>
+          <ellipse cx="80" cy="84" rx="7" ry="11" {...m} />
+          <ellipse cx="94" cy="84" rx="7" ry="11" {...m} />
+          <g {...LINE}>
+            <polyline points="87,62 87,100" />
+            <polyline points="75,133 87,100 99,133" />
+            <polyline points="80,64 78,92 66,72" />
+            <polyline points="94,64 96,92 108,72" />
+            <circle cx="87" cy="48" r="8" />
+          </g>
+          <rect x="58" y="66" width="16" height="6" rx="2" {...BELL} />
+          <rect x="100" y="66" width="16" height="6" rx="2" {...BELL} />
+        </>
+      );
+    case 'overhead-tricep':
+      return (
+        <>
+          <ellipse cx="92" cy="50" rx="6" ry="12" {...m} />
+          <g {...LINE}>
+            <polyline points="87,62 87,100" />
+            <polyline points="75,133 87,100 99,133" />
+            <polyline points="84,64 92,36 82,54" />
+            <polyline points="90,64 94,36 84,56" />
+            <circle cx="78" cy="48" r="8" />
+          </g>
+          <rect x="74" y="54" width="16" height="7" rx="2" {...BELL} />
+        </>
+      );
+    case 'quad-stretch':
+      return (
+        <>
+          <ellipse cx="104" cy="116" rx="16" ry="6" {...m} />
+          <g {...LINE}>
+            <polyline points="40,124 88,122" />
+            <polyline points="88,122 132,128 150,130" />
+            <polyline points="88,122 122,112 94,100" />
+            <polyline points="60,122 80,108 96,102" />
+            <circle cx="28" cy="120" r="8" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -575,6 +618,9 @@ export const FIGURE_NAMES = [
   'walk',
   'hip-flexor-stretch',
   'calf-stretch',
+  'bicep-curl',
+  'overhead-tricep',
+  'quad-stretch',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
