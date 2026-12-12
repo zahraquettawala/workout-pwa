@@ -1,28 +1,21 @@
 {
-  "date": "2026-12-08",
-  "title": "Tuesday quick arms",
-  "subtitle": "10 min · one 10 lb pair · standing, knee-friendly",
-  "feeling": "Quick and steady. Get in, feel strong, get out the door.",
-  "note": "Your knee gets a rest today: no jumping, squats or lunges. Stand tall, soft knees. If your knee is sore afterward, ice it for 10-15 min before you head out. Safe travels!",
+  "date": "2026-12-12",
+  "title": "Saturday upper body + core",
+  "subtitle": "25 min · 3 rounds · dumbbells + mat",
+  "feeling": "Legs rest after yesterday's 5 miles. Today is about feeling strong.",
+  "note": "Do all 6 moves, rest 45 sec, repeat 3 times. Drop to the next lighter dumbbell any time form slips. Sip water between rounds. Be out the door by 10!",
   "sections": [
     {
-      "label": "1 · Arms round · 3 rounds, ~8 min",
+      "label": "Upper body + core · 3 rounds, ~25 min",
       "color": "accent",
-      "instructions": "10 lb dumbbells for everything. Do all 4 moves, rest 20 sec, repeat 3 times. Drop to 5 lb if form slips.",
+      "instructions": "Move through all 6, rest 45 sec, then go again. 3 rounds total.",
       "items": [
-        { "id": "tue8-curl", "name": "Bicep curl", "detail": "10 lb · 12 reps", "cue": "Elbows pinned, slow down.", "figure": "bicep-curl" },
-        { "id": "tue8-press", "name": "Shoulder press", "detail": "10 lb · 10 reps", "cue": "Ribs down, press up.", "figure": "shoulder-press" },
-        { "id": "tue8-row", "name": "Bent-over row", "detail": "10 lb · 12 reps", "cue": "Hinge, squeeze shoulder blades. Lean on a counter if you like.", "figure": "row" },
-        { "id": "tue8-tricep", "name": "Overhead tricep extension", "detail": "one 10 lb · 12 reps", "cue": "Both hands on one bell, elbows by ears.", "figure": "overhead-tricep" }
-      ]
-    },
-    {
-      "label": "2 · Knee-friendly stretch · 2 min",
-      "color": "mauve",
-      "instructions": "Ease in, breathe, no bouncing.",
-      "items": [
-        { "id": "tue8-quad", "name": "Lying side quad stretch", "detail": "30 sec each leg", "cue": "Lie on your side, heel toward glute, hips forward. Gentle on the knee.", "figure": "quad-stretch" },
-        { "id": "tue8-hamstring", "name": "Seated hamstring stretch", "detail": "30 sec each leg", "cue": "Hinge from hips, soft knee.", "figure": "stretch" }
+        { "id": "sat12-press", "name": "Shoulder press", "detail": "15 lb · 10 reps", "cue": "Ribs down, press straight up.", "figure": "shoulder-press" },
+        { "id": "sat12-row", "name": "Single-arm row", "detail": "20 lb · 10 reps per side", "cue": "Hand on a chair or couch, pull elbow to hip.", "figure": "row" },
+        { "id": "sat12-pushup", "name": "Push-ups", "detail": "12 reps", "cue": "Long line head to heels. Knees down is fine.", "figure": "pushup" },
+        { "id": "sat12-curl", "name": "Bicep curl", "detail": "15 lb · 10 reps", "cue": "Elbows pinned, slow on the way down.", "figure": "bicep-curl" },
+        { "id": "sat12-tricep", "name": "Overhead triceps", "detail": "one 15 lb · 10 reps", "cue": "Both hands on one bell, elbows by ears.", "figure": "overhead-tricep" },
+        { "id": "sat12-deadbug", "name": "Dead bugs", "detail": "10 reps per side", "cue": "Low back pressed into the mat, slow and steady.", "figure": "dead-bug" }
       ]
     }
   ]
