@@ -1,21 +1,62 @@
 {
-  "date": "2026-12-12",
-  "title": "Saturday upper body + core",
-  "subtitle": "25 min · 3 rounds · dumbbells + mat",
-  "feeling": "Legs rest after yesterday's 5 miles. Today is about feeling strong.",
-  "note": "Do all 6 moves, rest 45 sec, repeat 3 times. Drop to the next lighter dumbbell any time form slips. Sip water between rounds. Be out the door by 10!",
+  "date": "2026-12-14",
+  "title": "Monday gym: strong + clear head",
+  "subtitle": "~55 min · Lifetime · legs, glutes, back, core + stepper",
+  "feeling": "Strong legs, strong back, then breathe it all out. Arms get a lighter day after Saturday.",
+  "note": "One machine at a time, finish all its sets before moving on. Pick a weight where the last 2 reps are hard but form stays clean. Rest about 60 sec and take slow breaths while you rest. Keep the leg curl light, your hamstring comes first. Sip water between machines.",
   "sections": [
     {
-      "label": "Upper body + core · 3 rounds, ~25 min",
-      "color": "accent",
-      "instructions": "Move through all 6, rest 45 sec, then go again. 3 rounds total.",
+      "label": "1 · Warm-up · 8 min",
+      "color": "sage",
+      "instructions": "Ease in. This is where the head starts to quiet down.",
       "items": [
-        { "id": "sat12-press", "name": "Shoulder press", "detail": "15 lb · 10 reps", "cue": "Ribs down, press straight up.", "figure": "shoulder-press" },
-        { "id": "sat12-row", "name": "Single-arm row", "detail": "20 lb · 10 reps per side", "cue": "Hand on a chair or couch, pull elbow to hip.", "figure": "row" },
-        { "id": "sat12-pushup", "name": "Push-ups", "detail": "12 reps", "cue": "Long line head to heels. Knees down is fine.", "figure": "pushup" },
-        { "id": "sat12-curl", "name": "Bicep curl", "detail": "15 lb · 10 reps", "cue": "Elbows pinned, slow on the way down.", "figure": "bicep-curl" },
-        { "id": "sat12-tricep", "name": "Overhead triceps", "detail": "one 15 lb · 10 reps", "cue": "Both hands on one bell, elbows by ears.", "figure": "overhead-tricep" },
-        { "id": "sat12-deadbug", "name": "Dead bugs", "detail": "10 reps per side", "cue": "Low back pressed into the mat, slow and steady.", "figure": "dead-bug" }
+        { "id": "mon14-walk", "name": "Incline walk", "detail": "5 min, easy, incline 4-6", "cue": "Long steps, swing your arms, breathe through your nose.", "figure": "walk", "durationSec": 300 },
+        { "id": "mon14-march", "name": "Knee hugs + leg swings", "detail": "1 min", "cue": "Hug each knee in, then 10 easy leg swings per side holding a rail.", "figure": "march", "durationSec": 60 },
+        { "id": "mon14-lunge", "name": "Bodyweight reverse lunge", "detail": "8 reps per side", "cue": "Slow and controlled, front knee over ankle. Wakes up knees and hips.", "figure": "reverse-lunge" },
+        { "id": "mon14-hipflexor", "name": "Hip flexor stretch", "detail": "30 sec per side", "cue": "Tuck your hips under, gentle lean forward.", "figure": "hip-flexor-stretch", "durationSec": 60 }
+      ]
+    },
+    {
+      "label": "2 · Strength · one machine at a time · ~25 min",
+      "color": "accent",
+      "instructions": "Finish all sets of one move, then go to the next. Tap a move when its sets are done.",
+      "items": [
+        { "id": "mon14-legpress", "name": "Leg press", "detail": "4 × 10-12 · heavy (lb)", "cue": "Feet hip-width, push through your heels, don't lock your knees.", "figure": "leg-press" },
+        { "id": "mon14-hipthrust", "name": "Dumbbell hip thrust", "detail": "3 × 12 · one 20 lb (or heavier)", "cue": "Upper back on a bench, bell on hips, squeeze glutes 1 sec at the top.", "figure": "hip-thrust" },
+        { "id": "mon14-pulldown", "name": "Lat pulldown", "detail": "4 × 10-12 · heavy (lb)", "cue": "Bar to upper chest, elbows down and back, slow on the way up.", "figure": "lat-pulldown" },
+        { "id": "mon14-row", "name": "Single-arm dumbbell row", "detail": "3 × 10 per side · 20-25 lb", "cue": "Hand and knee on the bench, pull elbow to hip.", "figure": "row" },
+        { "id": "mon14-legcurl", "name": "Leg curl", "detail": "3 × 12 · light (lb)", "cue": "Smooth and slow. Stop if the hamstring pulls.", "figure": "leg-curl" },
+        { "id": "mon14-chestpress", "name": "Chest press", "detail": "3 × 10 · moderate (lb)", "cue": "Handles at chest height, push out strong, slow back.", "figure": "chest-press" }
+      ]
+    },
+    {
+      "label": "3 · Stair stepper finisher · 9 min",
+      "color": "mauve",
+      "instructions": "5 rounds: 1 min hard, 1 min easy. The timer counts it for you, just push when it says Hard.",
+      "items": [
+        { "id": "mon14-stepper", "name": "Stair stepper intervals", "detail": "1 min hard / 1 min easy × 5", "cue": "Light hands on the rail, stand tall. Hard = level 9-10, easy = level 5-6.", "figure": "stair-stepper", "intervals": { "workSec": 60, "restSec": 60, "rounds": 5, "workLabel": "Hard", "restLabel": "Easy" } }
+      ]
+    },
+    {
+      "label": "4 · Core · 2 rounds · ~6 min",
+      "color": "sage",
+      "instructions": "Go through all 4, rest 30 sec, then once more.",
+      "items": [
+        { "id": "mon14-deadbug", "name": "Dead bugs", "detail": "10 reps per side", "cue": "Low back pressed into the mat, slow exhale as you reach.", "figure": "dead-bug" },
+        { "id": "mon14-revcrunch", "name": "Reverse crunch", "detail": "12 reps", "cue": "Curl hips off the mat, lower slowly.", "figure": "reverse-crunch" },
+        { "id": "mon14-bicycle", "name": "Bicycles", "detail": "20 total", "cue": "Slow twist, elbow toward the opposite knee.", "figure": "bicycle" },
+        { "id": "mon14-sideplank", "name": "Side plank (hand or knee)", "detail": "30 sec per side", "cue": "Straight arm or knee down, hips lifted.", "figure": "side-plank", "durationSec": 60 }
+      ]
+    },
+    {
+      "label": "5 · Calm-down stretch + breathing · 5 min",
+      "color": "neutral",
+      "instructions": "Slow everything down. Breathe in for 4, out for 6.",
+      "items": [
+        { "id": "mon14-hamstring", "name": "Seated hamstring fold", "detail": "1 min", "cue": "Soft knees, fold gently. No bouncing.", "figure": "stretch", "durationSec": 60 },
+        { "id": "mon14-quad", "name": "Lying quad stretch", "detail": "30 sec per side", "cue": "Lie on your side, pull your heel toward your glute.", "figure": "quad-stretch", "durationSec": 60 },
+        { "id": "mon14-calf", "name": "Calf stretch", "detail": "30 sec per side", "cue": "Heel down, lean in gently.", "figure": "calf-stretch", "durationSec": 60 },
+        { "id": "mon14-childs", "name": "Child's pose breathing", "detail": "2 min", "cue": "Knees wide, arms long. In for 4, out for 6. Let your shoulders drop.", "figure": "childs-pose", "durationSec": 120 }
       ]
     }
   ]

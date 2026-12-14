@@ -577,6 +577,18 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'childs-pose':
+      return (
+        <>
+          <ellipse cx="70" cy="112" rx="22" ry="6" transform="rotate(20 70 112)" {...m} />
+          <g {...LINE}>
+            <polyline points="36,133 72,133 48,106" />
+            <polyline points="48,106 92,122" />
+            <polyline points="92,122 142,132" />
+            <circle cx="104" cy="125" r="8" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -621,6 +633,7 @@ export const FIGURE_NAMES = [
   'bicep-curl',
   'overhead-tricep',
   'quad-stretch',
+  'childs-pose',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
