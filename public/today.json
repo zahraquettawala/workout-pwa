@@ -1,191 +1,42 @@
 {
   "date": "2026-12-14",
-  "title": "Monday gym: strong + clear head",
-  "subtitle": "~55 min · building gym · dumbbells, stepper, core",
-  "feeling": "Strong legs, strong back, then breathe it all out. Arms get a lighter day after Saturday.",
-  "note": "One move at a time, finish all its sets before the next. Pick dumbbells where the last 2 reps are hard but form stays clean. Rest about 60 sec and take slow breaths while you rest. Go easy on the RDLs, your hamstring comes first. Sip water between moves.",
+  "title": "Monday gym: simple + strong",
+  "subtitle": "~40 min · walk, 4 moves × 3, stepper, stretch",
+  "feeling": "Nothing to think about. Same 4 moves, same weight, then breathe it out.",
+  "note": "Use 15 lb dumbbells for everything. 10 reps each, rest 1 min after each round.",
   "sections": [
     {
-      "label": "1 · Warm-up · 8 min",
+      "label": "1 · Warm-up · 5 min",
       "color": "sage",
-      "instructions": "Ease in. This is where the head starts to quiet down.",
       "items": [
-        {
-          "id": "mon14-walk",
-          "name": "Incline walk",
-          "detail": "5 min, easy treadmill, incline 4-6",
-          "cue": "Long steps, swing your arms, breathe through your nose.",
-          "figure": "walk",
-          "durationSec": 300
-        },
-        {
-          "id": "mon14-march",
-          "name": "Knee hugs + leg swings",
-          "detail": "1 min",
-          "cue": "Hug each knee in, then 10 easy leg swings per side holding a rail.",
-          "figure": "march",
-          "durationSec": 60
-        },
-        {
-          "id": "mon14-lunge",
-          "name": "Bodyweight reverse lunge",
-          "detail": "8 reps per side, no weights",
-          "cue": "Slow and controlled, front knee over ankle. Wakes up knees and hips.",
-          "figure": "reverse-lunge"
-        },
-        {
-          "id": "mon14-hipflexor",
-          "name": "Hip flexor stretch",
-          "detail": "30 sec per side",
-          "cue": "Tuck your hips under, gentle lean forward.",
-          "figure": "hip-flexor-stretch",
-          "durationSec": 60
-        }
+        { "id": "mon14s-walk", "name": "Treadmill walk", "detail": "5 min, incline 4-6", "cue": "Easy pace, long steps.", "figure": "walk", "durationSec": 300 }
       ]
     },
     {
-      "label": "2 · Strength · one move at a time · ~25 min",
+      "label": "2 · Circuit · 3 rounds",
       "color": "accent",
-      "instructions": "Finish all sets of one move, then go to the next. Tap a move when its sets are done.",
+      "instructions": "Do all 4, rest 1 min, repeat. 3 rounds total.",
       "items": [
-        {
-          "id": "mon14-goblet",
-          "name": "Goblet squat",
-          "detail": "4 × 10-12 · one 20-25 lb",
-          "cue": "Hold the bell at your chest, sit deep, drive up through your heels.",
-          "figure": "goblet-squat"
-        },
-        {
-          "id": "mon14-rdl",
-          "name": "Dumbbell RDL",
-          "detail": "3 × 10 · two 15-20 lb",
-          "cue": "Soft knees, push hips back, stop where you feel a gentle hamstring stretch.",
-          "figure": "rdl"
-        },
-        {
-          "id": "mon14-hipthrust",
-          "name": "Dumbbell hip thrust",
-          "detail": "3 × 12 · one 20-25 lb",
-          "cue": "Upper back on a bench, feet on the floor, squeeze glutes 1 sec at the top.",
-          "figure": "hip-thrust"
-        },
-        {
-          "id": "mon14-row",
-          "name": "Single-arm dumbbell row",
-          "detail": "3 × 10 per side · 20-25 lb",
-          "cue": "Hand and knee on the bench, pull elbow to hip.",
-          "figure": "row"
-        },
-        {
-          "id": "mon14-lunge2",
-          "name": "Dumbbell reverse lunge",
-          "detail": "3 × 8 per side · two 15 lb",
-          "cue": "Step back softly, front knee over ankle, stand tall.",
-          "figure": "reverse-lunge"
-        },
-        {
-          "id": "mon14-pushup",
-          "name": "Push-ups",
-          "detail": "2 × 10",
-          "cue": "Long line head to heels. Knees down is fine.",
-          "figure": "pushup"
-        }
+        { "id": "mon14s-squat", "name": "Goblet squat", "detail": "one 15 lb · 10 reps", "cue": "Sit deep, stand tall.", "figure": "goblet-squat" },
+        { "id": "mon14s-rdl", "name": "Dumbbell RDL", "detail": "two 15 lb · 10 reps", "cue": "Hips back, soft knees.", "figure": "rdl" },
+        { "id": "mon14s-row", "name": "Single-arm row", "detail": "15 lb · 10 per side", "cue": "Elbow to hip.", "figure": "row" },
+        { "id": "mon14s-lunge", "name": "Reverse lunge", "detail": "two 15 lb · 10 per side", "cue": "Step back, stand tall.", "figure": "reverse-lunge" }
       ]
     },
     {
-      "label": "3 · Stair stepper finisher · 9 min",
+      "label": "3 · Stair stepper · 9 min",
       "color": "mauve",
-      "instructions": "5 rounds: 1 min hard, 1 min easy. The timer counts it for you. Stepper taken? Use the Peloton bike instead.",
+      "instructions": "Hit start. Push when it says Hard, relax when it says Easy. (Stepper taken? Use the Peloton.)",
       "items": [
-        {
-          "id": "mon14-stepper",
-          "name": "Stair stepper intervals",
-          "detail": "1 min hard / 1 min easy × 5",
-          "cue": "Stepper: light hands on the rail, hard = level 9-10, easy = 5-6. Peloton: just pedal, turn the red knob right for Hard and left for Easy.",
-          "figure": "stair-stepper",
-          "intervals": {
-            "workSec": 60,
-            "restSec": 60,
-            "rounds": 5,
-            "workLabel": "Hard",
-            "restLabel": "Easy"
-          }
-        }
+        { "id": "mon14s-stepper", "name": "Stepper intervals", "detail": "1 min hard / 1 min easy × 5", "cue": "Hard = level 9-10, easy = 5-6.", "figure": "stair-stepper", "intervals": { "workSec": 60, "restSec": 60, "rounds": 5, "workLabel": "Hard", "restLabel": "Easy" } }
       ]
     },
     {
-      "label": "4 · Core · 2 rounds · ~6 min",
-      "color": "sage",
-      "instructions": "Go through all 4, rest 30 sec, then once more.",
-      "items": [
-        {
-          "id": "mon14-deadbug",
-          "name": "Dead bugs",
-          "detail": "10 reps per side",
-          "cue": "Low back pressed into the mat, slow exhale as you reach.",
-          "figure": "dead-bug"
-        },
-        {
-          "id": "mon14-revcrunch",
-          "name": "Reverse crunch",
-          "detail": "12 reps",
-          "cue": "Curl hips off the mat, lower slowly.",
-          "figure": "reverse-crunch"
-        },
-        {
-          "id": "mon14-bicycle",
-          "name": "Bicycles",
-          "detail": "20 total",
-          "cue": "Slow twist, elbow toward the opposite knee.",
-          "figure": "bicycle"
-        },
-        {
-          "id": "mon14-sideplank",
-          "name": "Side plank (hand or knee)",
-          "detail": "30 sec per side",
-          "cue": "Straight arm or knee down, hips lifted.",
-          "figure": "side-plank",
-          "durationSec": 60
-        }
-      ]
-    },
-    {
-      "label": "5 · Calm-down stretch + breathing · 5 min",
+      "label": "4 · Stretch + breathe · 3 min",
       "color": "neutral",
-      "instructions": "Slow everything down. Breathe in for 4, out for 6.",
       "items": [
-        {
-          "id": "mon14-hamstring",
-          "name": "Seated hamstring fold",
-          "detail": "1 min",
-          "cue": "Soft knees, fold gently. No bouncing.",
-          "figure": "stretch",
-          "durationSec": 60
-        },
-        {
-          "id": "mon14-quad",
-          "name": "Lying quad stretch",
-          "detail": "30 sec per side",
-          "cue": "Lie on your side, pull your heel toward your glute.",
-          "figure": "quad-stretch",
-          "durationSec": 60
-        },
-        {
-          "id": "mon14-calf",
-          "name": "Calf stretch",
-          "detail": "30 sec per side",
-          "cue": "Heel down, lean in gently.",
-          "figure": "calf-stretch",
-          "durationSec": 60
-        },
-        {
-          "id": "mon14-childs",
-          "name": "Child's pose breathing",
-          "detail": "2 min",
-          "cue": "Knees wide, arms long. In for 4, out for 6. Let your shoulders drop.",
-          "figure": "childs-pose",
-          "durationSec": 120
-        }
+        { "id": "mon14s-fold", "name": "Hamstring fold", "detail": "1 min", "cue": "Soft knees, fold gently.", "figure": "stretch", "durationSec": 60 },
+        { "id": "mon14s-childs", "name": "Child's pose breathing", "detail": "2 min", "cue": "In for 4, out for 6.", "figure": "childs-pose", "durationSec": 120 }
       ]
     }
   ]
