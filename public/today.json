@@ -1,29 +1,21 @@
 {
-  "date": "2026-12-14",
-  "title": "Monday gym: simple + strong",
-  "subtitle": "~40 min · stairs, jog, 4 moves × 3, stretch",
-  "feeling": "Nothing to think about. Same 4 moves, same weight, then breathe it out.",
-  "note": "Use 15 lb dumbbells for everything. 10 reps each, rest 1 min after each round.",
+  "date": "2026-12-15",
+  "title": "Tuesday gym: upper body + core",
+  "subtitle": "~38 min · incline walk, 4 moves × 3, core, stretch",
+  "feeling": "Legs get the day off. Arms, shoulders and core get the fun.",
+  "note": "15 lb dumbbells, with 20 lb for curls and the overhead tricep if they feel good. 10 reps each, rest 1 min after each round.",
   "sections": [
     {
-      "label": "1 · Cardio · 15 min",
+      "label": "1 · Warm-up · 10 min",
       "color": "mauve",
       "items": [
         {
-          "id": "mon14s-stairs",
-          "name": "Stair stepper",
-          "detail": "10 min",
-          "cue": "Stand tall, light hands on the rail.",
-          "figure": "stair-stepper",
+          "id": "tue15-walk",
+          "name": "Incline walk",
+          "detail": "10 min · incline 6, speed 3.2",
+          "cue": "Easy pace, swing your arms. Hands off the rails.",
+          "figure": "walk",
           "durationSec": 600
-        },
-        {
-          "id": "mon14s-jog",
-          "name": "Treadmill jog",
-          "detail": "5 min, speed 7",
-          "cue": "Relaxed shoulders, steady breathing.",
-          "figure": "run",
-          "durationSec": 300
         }
       ]
     },
@@ -33,52 +25,95 @@
       "instructions": "Do all 4, rest 1 min, repeat. 3 rounds total.",
       "items": [
         {
-          "id": "mon14s-squat",
-          "name": "Goblet squat",
-          "detail": "one 15 lb · 10 reps",
-          "cue": "Sit deep, stand tall.",
-          "figure": "goblet-squat"
-        },
-        {
-          "id": "mon14s-rdl",
-          "name": "Dumbbell RDL",
+          "id": "tue15-press",
+          "name": "Shoulder press",
           "detail": "two 15 lb · 10 reps",
-          "cue": "Hips back, soft knees.",
-          "figure": "rdl"
+          "cue": "Standing, ribs down, press straight up.",
+          "figure": "shoulder-press"
         },
         {
-          "id": "mon14s-row",
-          "name": "Single-arm row",
-          "detail": "15 lb · 10 per side",
-          "cue": "Elbow to hip.",
-          "figure": "row"
+          "id": "tue15-pushup",
+          "name": "Push-ups",
+          "detail": "10 reps",
+          "cue": "Long body, chest to the floor. Knees down is fine.",
+          "figure": "pushup"
         },
         {
-          "id": "mon14s-lunge",
-          "name": "Reverse lunge",
-          "detail": "two 15 lb · 10 per side",
-          "cue": "Step back, stand tall.",
-          "figure": "reverse-lunge"
+          "id": "tue15-curl",
+          "name": "Bicep curl",
+          "detail": "two 20 lb (or 15 lb) · 10 reps",
+          "cue": "Elbows pinned, slow on the way down.",
+          "figure": "bicep-curl"
+        },
+        {
+          "id": "tue15-tri",
+          "name": "Overhead tricep",
+          "detail": "one 20 lb, both hands · 10 reps",
+          "cue": "Elbows point up, lower behind your head.",
+          "figure": "overhead-tricep"
         }
       ]
     },
     {
-      "label": "3 · Stretch + breathe · 3 min",
+      "label": "3 · Core · 2 rounds",
+      "color": "sage",
+      "instructions": "On the mat. Go straight through, rest 30 sec, repeat once.",
+      "items": [
+        {
+          "id": "tue15-deadbug",
+          "name": "Dead bugs",
+          "detail": "10 per side",
+          "cue": "Low back stays down. Breathe out as you reach.",
+          "figure": "dead-bug"
+        },
+        {
+          "id": "tue15-revcrunch",
+          "name": "Reverse crunch",
+          "detail": "10 reps",
+          "cue": "Curl hips up slowly, no swinging.",
+          "figure": "reverse-crunch"
+        },
+        {
+          "id": "tue15-bicycle",
+          "name": "Bicycles",
+          "detail": "20 total",
+          "cue": "Slow twist, shoulder toward knee.",
+          "figure": "bicycle"
+        },
+        {
+          "id": "tue15-sideplank",
+          "name": "Side plank on your hand",
+          "detail": "20 sec per side",
+          "cue": "Straight arm, hips high. Bottom knee down is fine.",
+          "figure": "side-plank"
+        }
+      ]
+    },
+    {
+      "label": "4 · Stretch + breathe · 4 min",
       "color": "neutral",
       "items": [
         {
-          "id": "mon14s-fold",
-          "name": "Hamstring fold",
+          "id": "tue15-fold",
+          "name": "Gentle hamstring fold",
           "detail": "1 min",
-          "cue": "Soft knees, fold gently.",
+          "cue": "Soft knees, just hang. No bouncing on sore legs.",
           "figure": "stretch",
           "durationSec": 60
         },
         {
-          "id": "mon14s-childs",
+          "id": "tue15-quad",
+          "name": "Quad stretch",
+          "detail": "30 sec per side",
+          "cue": "Hold a wall, knees together.",
+          "figure": "quad-stretch",
+          "durationSec": 60
+        },
+        {
+          "id": "tue15-childs",
           "name": "Child's pose breathing",
           "detail": "2 min",
-          "cue": "In for 4, out for 6.",
+          "cue": "In for 4, out for 6. Let your shoulders melt.",
           "figure": "childs-pose",
           "durationSec": 120
         }
