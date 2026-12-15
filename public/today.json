@@ -1,54 +1,69 @@
 {
   "date": "2026-12-15",
-  "title": "Tuesday gym: upper body + core",
-  "subtitle": "~38 min · incline walk, 4 moves × 3, core, stretch",
-  "feeling": "Legs get the day off. Arms, shoulders and core get the fun.",
-  "note": "15 lb dumbbells, with 20 lb for curls and the overhead tricep if they feel good. 10 reps each, rest 1 min after each round.",
+  "title": "Tuesday gym: strong upper body + core",
+  "subtitle": "~40 min · walk intervals, 4 moves × 4, core, stretch",
+  "feeling": "Go hard and feel good. Legs rest, chest stays gentle, arms and shoulders do the work.",
+  "note": "Heavier today: 20 lb for press and curls, 25 lb for the overhead tricep. Drop to 15 lb anytime. 10 reps each, rest 1 min after each round.",
   "sections": [
     {
-      "label": "1 · Warm-up · 10 min",
+      "label": "1 · Cardio intervals · 12 min",
       "color": "mauve",
+      "instructions": "Warm up 2 min easy, then let the timer call it: 1 min hard, 1 min easy, 5 times.",
       "items": [
         {
           "id": "tue15-walk",
-          "name": "Incline walk",
-          "detail": "10 min · incline 6, speed 3.2",
-          "cue": "Easy pace, swing your arms. Hands off the rails.",
+          "name": "Easy incline walk",
+          "detail": "2 min · incline 5, speed 3.0",
+          "cue": "Loosen up, swing your arms.",
           "figure": "walk",
-          "durationSec": 600
+          "durationSec": 120
+        },
+        {
+          "id": "tue15-hills",
+          "name": "Incline walk intervals",
+          "detail": "5 × (1 min hard / 1 min easy)",
+          "cue": "Hard: incline 12, speed 3.5, hands off the rails. Easy: incline 5, speed 3.0.",
+          "figure": "walk",
+          "intervals": {
+            "workSec": 60,
+            "restSec": 60,
+            "rounds": 5,
+            "workLabel": "Hard",
+            "restLabel": "Easy"
+          }
         }
       ]
     },
     {
-      "label": "2 · Circuit · 3 rounds",
+      "label": "2 · Circuit · 4 rounds",
       "color": "accent",
-      "instructions": "Do all 4, rest 1 min, repeat. 3 rounds total.",
+      "instructions": "Do all 4, rest 1 min, repeat. 4 rounds total.",
       "items": [
         {
           "id": "tue15-press",
           "name": "Shoulder press",
-          "detail": "two 15 lb · 10 reps",
+          "detail": "two 20 lb · 10 reps",
           "cue": "Standing, ribs down, press straight up.",
           "figure": "shoulder-press"
         },
         {
-          "id": "tue15-pushup",
-          "name": "Push-ups",
-          "detail": "10 reps",
-          "cue": "Long body, chest to the floor. Knees down is fine.",
-          "figure": "pushup"
+          "id": "tue15-fly",
+          "name": "Bent-over reverse fly",
+          "detail": "two 10 lb · 12 reps",
+          "cue": "Hinge forward, open arms wide, squeeze shoulder blades. Easy on the chest.",
+          "figure": "pull-apart"
         },
         {
           "id": "tue15-curl",
           "name": "Bicep curl",
-          "detail": "two 20 lb (or 15 lb) · 10 reps",
+          "detail": "two 20 lb · 10 reps",
           "cue": "Elbows pinned, slow on the way down.",
           "figure": "bicep-curl"
         },
         {
           "id": "tue15-tri",
           "name": "Overhead tricep",
-          "detail": "one 20 lb, both hands · 10 reps",
+          "detail": "one 25 lb, both hands · 10 reps",
           "cue": "Elbows point up, lower behind your head.",
           "figure": "overhead-tricep"
         }
