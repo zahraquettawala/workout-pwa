@@ -1,29 +1,29 @@
 {
   "date": "2026-12-15",
   "title": "Tuesday gym: strong upper body + core",
-  "subtitle": "~40 min · walk intervals, 4 moves × 4, Sammy Clarke core, stretch",
+  "subtitle": "~40 min · stepper intervals, 4 moves × 4, Sammy Clarke core, stretch",
   "feeling": "Go hard and feel good. Legs rest, chest stays gentle, arms and shoulders do the work.",
   "note": "Heavier today: 20 lb for press and curls, 25 lb for the overhead tricep. Drop to 15 lb anytime. 10 reps each, rest 1 min after each round.",
   "sections": [
     {
-      "label": "1 · Cardio intervals · 12 min",
+      "label": "1 · Stair stepper intervals · 12 min",
       "color": "mauve",
-      "instructions": "Warm up 2 min easy, then let the timer call it: 1 min hard, 1 min easy, 5 times.",
+      "instructions": "2 min easy, then let the timer call it: 1 min hard, 1 min easy, 5 times.",
       "items": [
         {
-          "id": "tue15-walk",
-          "name": "Easy incline walk",
-          "detail": "2 min · incline 5, speed 3.0",
-          "cue": "Loosen up, swing your arms.",
-          "figure": "walk",
+          "id": "tue15-stepeasy",
+          "name": "Easy stepper",
+          "detail": "2 min · level 5",
+          "cue": "Stand tall, light hands on the rail.",
+          "figure": "stair-stepper",
           "durationSec": 120
         },
         {
-          "id": "tue15-hills",
-          "name": "Incline walk intervals",
-          "detail": "5 × (1 min hard / 1 min easy)",
-          "cue": "Hard: incline 12, speed 3.5, hands off the rails. Easy: incline 5, speed 3.0.",
-          "figure": "walk",
+          "id": "tue15-stepiv",
+          "name": "Stepper intervals",
+          "detail": "5 × (1 min hard level 9-10 / 1 min easy level 5)",
+          "cue": "Hard: push through your whole foot, stay upright. Easy: breathe and recover.",
+          "figure": "stair-stepper",
           "intervals": {
             "workSec": 60,
             "restSec": 60,
