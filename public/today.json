@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
   "title": "Tuesday gym: strong upper body + core",
-  "subtitle": "~40 min · walk intervals, 4 moves × 4, core, stretch",
+  "subtitle": "~40 min · walk intervals, 4 moves × 4, Sammy Clarke core, stretch",
   "feeling": "Go hard and feel good. Legs rest, chest stays gentle, arms and shoulders do the work.",
   "note": "Heavier today: 20 lb for press and curls, 25 lb for the overhead tricep. Drop to 15 lb anytime. 10 reps each, rest 1 min after each round.",
   "sections": [
@@ -70,37 +70,15 @@
       ]
     },
     {
-      "label": "3 · Core · 2 rounds",
+      "label": "3 · Core · Sammy Clarke video",
       "color": "sage",
-      "instructions": "On the mat. Go straight through, rest 30 sec, repeat once.",
       "items": [
         {
-          "id": "tue15-deadbug",
-          "name": "Dead bugs",
-          "detail": "10 per side",
-          "cue": "Low back stays down. Breathe out as you reach.",
+          "id": "tue15-sammy",
+          "name": "Sammy Clarke abs video",
+          "detail": "your pick, 10-15 min",
+          "cue": "Planks on your hands, not your forearms. Low back stays down.",
           "figure": "dead-bug"
-        },
-        {
-          "id": "tue15-revcrunch",
-          "name": "Reverse crunch",
-          "detail": "10 reps",
-          "cue": "Curl hips up slowly, no swinging.",
-          "figure": "reverse-crunch"
-        },
-        {
-          "id": "tue15-bicycle",
-          "name": "Bicycles",
-          "detail": "20 total",
-          "cue": "Slow twist, shoulder toward knee.",
-          "figure": "bicycle"
-        },
-        {
-          "id": "tue15-sideplank",
-          "name": "Side plank on your hand",
-          "detail": "20 sec per side",
-          "cue": "Straight arm, hips high. Bottom knee down is fine.",
-          "figure": "side-plank"
         }
       ]
     },
