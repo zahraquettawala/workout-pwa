@@ -1,9 +1,9 @@
 {
   "date": "2026-12-16",
-  "title": "Wednesday: easy outdoor jog + stretch",
+  "title": "Wednesday: easy treadmill jog + stretch",
   "subtitle": "~53 min \u00b7 walk, hamstring warm-up, 35-min slow jog, cool-down, full stretch",
   "feeling": "Calm and energizing. Slow and easy, the kind of run that clears your head and leaves you with energy for the day.",
-  "note": "Knee-friendly today: flat route, short quick strides, conversation pace. Walk breaks are totally fine if your knees ache. Stop if you feel any sharp pain. Don't skip the stretch at the end, it's part of the run.",
+  "note": "Knee-friendly today: treadmill at speed 5-5.5 with 1% incline, short quick strides, conversation pace. Walk breaks are totally fine if your knees ache. Stop if you feel any sharp pain. Don't skip the stretch at the end, it's part of the run.",
   "sections": [
     {
       "label": "1 \u00b7 Warm-up walk \u00b7 5 min",
@@ -55,15 +55,15 @@
       ]
     },
     {
-      "label": "2 \u00b7 Slow steady jog \u00b7 35 min",
+      "label": "2 \u00b7 Slow steady treadmill jog \u00b7 35 min",
       "color": "accent",
-      "instructions": "One easy pace the whole way. No intervals. Walk a minute anytime your knees want it.",
+      "instructions": "One easy pace the whole way. No intervals. Slow to a walk anytime your knees want it.",
       "items": [
         {
           "id": "wed16-jog",
-          "name": "Slow steady jog",
-          "detail": "35 min \u00b7 flat ground",
-          "cue": "Short, light steps landing under you. Easy enough to chat.",
+          "name": "Slow treadmill jog",
+          "detail": "35 min \u00b7 speed 5-5.5 \u00b7 1% incline",
+          "cue": "Short, light steps. Easy enough to chat. Drop to a walk anytime.",
           "figure": "run",
           "durationSec": 2100
         }
