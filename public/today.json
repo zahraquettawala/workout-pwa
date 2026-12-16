@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
   "title": "Wednesday: easy outdoor jog + stretch",
-  "subtitle": "~50 min · walk warm-up, 35-min slow jog, cool-down, full stretch",
+  "subtitle": "~53 min \u00b7 walk, hamstring warm-up, 35-min slow jog, cool-down, full stretch",
   "feeling": "Calm and energizing. Slow and easy, the kind of run that clears your head and leaves you with energy for the day.",
   "note": "Knee-friendly today: flat route, short quick strides, conversation pace. Walk breaks are totally fine if your knees ache. Stop if you feel any sharp pain. Don't skip the stretch at the end, it's part of the run.",
   "sections": [
     {
-      "label": "1 · Warm-up walk · 5 min",
+      "label": "1 \u00b7 Warm-up walk \u00b7 5 min",
       "color": "sage",
       "items": [
         {
@@ -20,14 +20,49 @@
       ]
     },
     {
-      "label": "2 · Slow steady jog · 35 min",
+      "label": "1b \u00b7 Loosen your hamstrings \u00b7 3 min",
+      "color": "sage",
+      "instructions": "Right after the walk, before you jog. Easy and controlled, no forcing.",
+      "items": [
+        {
+          "id": "wed16-swing",
+          "name": "Leg swings",
+          "detail": "10 per leg",
+          "cue": "Hold a wall or pole, swing front to back, let the range grow slowly.",
+          "figure": "march"
+        },
+        {
+          "id": "wed16-sweep",
+          "name": "Walking hamstring sweeps",
+          "detail": "8 per leg",
+          "cue": "Heel forward, toes up, hinge and sweep your hands down past the shin.",
+          "figure": "sl-rdl"
+        },
+        {
+          "id": "wed16-bridge",
+          "name": "Glute bridges",
+          "detail": "10 reps",
+          "cue": "Squeeze your glutes at the top. Strong glutes take pressure off your knees.",
+          "figure": "glute-bridge"
+        },
+        {
+          "id": "wed16-squat",
+          "name": "Bodyweight squats",
+          "detail": "10 reps",
+          "cue": "No weights. Knees track over your toes, sit back slowly.",
+          "figure": "goblet-squat"
+        }
+      ]
+    },
+    {
+      "label": "2 \u00b7 Slow steady jog \u00b7 35 min",
       "color": "accent",
       "instructions": "One easy pace the whole way. No intervals. Walk a minute anytime your knees want it.",
       "items": [
         {
           "id": "wed16-jog",
           "name": "Slow steady jog",
-          "detail": "35 min · flat ground",
+          "detail": "35 min \u00b7 flat ground",
           "cue": "Short, light steps landing under you. Easy enough to chat.",
           "figure": "run",
           "durationSec": 2100
@@ -35,7 +70,7 @@
       ]
     },
     {
-      "label": "3 · Cool-down walk · 3 min",
+      "label": "3 \u00b7 Cool-down walk \u00b7 3 min",
       "color": "mauve",
       "items": [
         {
@@ -49,7 +84,7 @@
       ]
     },
     {
-      "label": "4 · Stretch for your knees · 5 min (don't skip!)",
+      "label": "4 \u00b7 Stretch for your knees \u00b7 5 min (don't skip!)",
       "color": "neutral",
       "instructions": "This is what keeps your knees happy. Hold each one, no bouncing.",
       "items": [
