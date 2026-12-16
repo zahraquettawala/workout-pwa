@@ -1,114 +1,89 @@
 {
-  "date": "2026-12-15",
-  "title": "Tuesday gym: strong upper body + core",
-  "subtitle": "~40 min · stepper intervals, 4 moves × 4, Sammy Clarke core, stretch",
-  "feeling": "Go hard and feel good. Legs rest, chest stays gentle, arms and shoulders do the work.",
-  "note": "Heavier today: 20 lb for press and curls, 25 lb for the overhead tricep. Drop to 15 lb anytime. 10 reps each, rest 1 min after each round.",
+  "date": "2026-12-16",
+  "title": "Wednesday: easy outdoor jog + stretch",
+  "subtitle": "~50 min · walk warm-up, 35-min slow jog, cool-down, full stretch",
+  "feeling": "Calm and energizing. Slow and easy, the kind of run that clears your head and leaves you with energy for the day.",
+  "note": "Knee-friendly today: flat route, short quick strides, conversation pace. Walk breaks are totally fine if your knees ache. Stop if you feel any sharp pain. Don't skip the stretch at the end, it's part of the run.",
   "sections": [
     {
-      "label": "1 · Stair stepper intervals · 12 min",
-      "color": "mauve",
-      "instructions": "2 min easy, then let the timer call it: 1 min hard, 1 min easy, 5 times.",
-      "items": [
-        {
-          "id": "tue15-stepeasy",
-          "name": "Easy stepper",
-          "detail": "2 min · level 5",
-          "cue": "Stand tall, light hands on the rail.",
-          "figure": "stair-stepper",
-          "durationSec": 120
-        },
-        {
-          "id": "tue15-stepiv",
-          "name": "Stepper intervals",
-          "detail": "5 × (1 min hard level 9-10 / 1 min easy level 5)",
-          "cue": "Hard: push through your whole foot, stay upright. Easy: breathe and recover.",
-          "figure": "stair-stepper",
-          "intervals": {
-            "workSec": 60,
-            "restSec": 60,
-            "rounds": 5,
-            "workLabel": "Hard",
-            "restLabel": "Easy"
-          }
-        }
-      ]
-    },
-    {
-      "label": "2 · Circuit · 4 rounds",
-      "color": "accent",
-      "instructions": "Do all 4, rest 1 min, repeat. 4 rounds total.",
-      "items": [
-        {
-          "id": "tue15-press",
-          "name": "Shoulder press",
-          "detail": "two 20 lb · 10 reps",
-          "cue": "Standing, ribs down, press straight up.",
-          "figure": "shoulder-press"
-        },
-        {
-          "id": "tue15-fly",
-          "name": "Bent-over reverse fly",
-          "detail": "two 10 lb · 12 reps",
-          "cue": "Hinge forward, open arms wide, squeeze shoulder blades. Easy on the chest.",
-          "figure": "pull-apart"
-        },
-        {
-          "id": "tue15-curl",
-          "name": "Bicep curl",
-          "detail": "two 20 lb · 10 reps",
-          "cue": "Elbows pinned, slow on the way down.",
-          "figure": "bicep-curl"
-        },
-        {
-          "id": "tue15-tri",
-          "name": "Overhead tricep",
-          "detail": "one 25 lb, both hands · 10 reps",
-          "cue": "Elbows point up, lower behind your head.",
-          "figure": "overhead-tricep"
-        }
-      ]
-    },
-    {
-      "label": "3 · Core · Sammy Clarke video",
+      "label": "1 · Warm-up walk · 5 min",
       "color": "sage",
       "items": [
         {
-          "id": "tue15-sammy",
-          "name": "Sammy Clarke abs video",
-          "detail": "your pick, 10-15 min",
-          "cue": "Planks on your hands, not your forearms. Low back stays down.",
-          "figure": "dead-bug"
+          "id": "wed16-walk",
+          "name": "Brisk walk",
+          "detail": "5 min",
+          "cue": "Swing your arms, let your knees and hips wake up.",
+          "figure": "walk",
+          "durationSec": 300
         }
       ]
     },
     {
-      "label": "4 · Stretch + breathe · 4 min",
-      "color": "neutral",
+      "label": "2 · Slow steady jog · 35 min",
+      "color": "accent",
+      "instructions": "One easy pace the whole way. No intervals. Walk a minute anytime your knees want it.",
       "items": [
         {
-          "id": "tue15-fold",
+          "id": "wed16-jog",
+          "name": "Slow steady jog",
+          "detail": "35 min · flat ground",
+          "cue": "Short, light steps landing under you. Easy enough to chat.",
+          "figure": "run",
+          "durationSec": 2100
+        }
+      ]
+    },
+    {
+      "label": "3 · Cool-down walk · 3 min",
+      "color": "mauve",
+      "items": [
+        {
+          "id": "wed16-cool",
+          "name": "Easy walk",
+          "detail": "3 min",
+          "cue": "Let your breath settle.",
+          "figure": "walk",
+          "durationSec": 180
+        }
+      ]
+    },
+    {
+      "label": "4 · Stretch for your knees · 5 min (don't skip!)",
+      "color": "neutral",
+      "instructions": "This is what keeps your knees happy. Hold each one, no bouncing.",
+      "items": [
+        {
+          "id": "wed16-quad",
+          "name": "Quad stretch",
+          "detail": "45 sec per side",
+          "cue": "Hold a wall or tree, knees together, hips tucked.",
+          "figure": "quad-stretch",
+          "durationSec": 90
+        },
+        {
+          "id": "wed16-fold",
           "name": "Gentle hamstring fold",
           "detail": "1 min",
-          "cue": "Soft knees, just hang. No bouncing on sore legs.",
+          "cue": "Soft knees, just hang. Hamstrings were sore Monday, so go easy.",
           "figure": "stretch",
           "durationSec": 60
         },
         {
-          "id": "tue15-quad",
-          "name": "Quad stretch",
+          "id": "wed16-calf",
+          "name": "Calf stretch",
           "detail": "30 sec per side",
-          "cue": "Hold a wall, knees together.",
-          "figure": "quad-stretch",
+          "cue": "Hands on a wall, back heel down, back knee straight.",
+          "figure": "calf-stretch",
           "durationSec": 60
         },
         {
-          "id": "tue15-childs",
-          "name": "Child's pose breathing",
-          "detail": "2 min",
-          "cue": "In for 4, out for 6. Let your shoulders melt.",
-          "figure": "childs-pose",
-          "durationSec": 120
+          "id": "wed16-hip",
+          "name": "Hip flexor stretch",
+          "detail": "30 sec per side",
+          "cue": "Low lunge, tuck your hips, feel the front of the back leg.",
+          "figure": "hip-flexor-stretch",
+          "durationSec": 60
         }
       ]
     }
