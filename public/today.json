@@ -1,124 +1,101 @@
 {
-  "date": "2026-12-16",
-  "title": "Wednesday: easy treadmill jog + stretch",
-  "subtitle": "~53 min \u00b7 walk, hamstring warm-up, 35-min slow jog, cool-down, full stretch",
-  "feeling": "Calm and energizing. Slow and easy, the kind of run that clears your head and leaves you with energy for the day.",
-  "note": "Knee-friendly today: treadmill at speed 5-5.5 with 1% incline, short quick strides, conversation pace. Walk breaks are totally fine if your knees ache. Stop if you feel any sharp pain. Don't skip the stretch at the end, it's part of the run.",
+  "date": "2026-12-20",
+  "title": "Sunday night: quick full-body lift",
+  "subtitle": "~20 min \u00b7 3 rounds of 5 moves, then a calm stretch",
+  "feeling": "Strong and calm. Wake your muscles up, then wind down for sleep.",
+  "note": "One round, repeated 3 times. Moderate effort, not max: leave 2-3 reps in the tank so you can still fall asleep. Knee-friendly, no jumping or lunges. If your meds have you feeling rough, 2 rounds is a win.",
   "sections": [
     {
-      "label": "1 \u00b7 Warm-up walk \u00b7 5 min",
+      "label": "1 \u00b7 Quick warm-up \u00b7 2 min",
       "color": "sage",
       "items": [
         {
-          "id": "wed16-walk",
-          "name": "Brisk walk",
-          "detail": "5 min",
-          "cue": "Swing your arms, let your knees and hips wake up.",
-          "figure": "walk",
-          "durationSec": 300
-        }
-      ]
-    },
-    {
-      "label": "1b \u00b7 Loosen your hamstrings \u00b7 3 min",
-      "color": "sage",
-      "instructions": "Right after the walk, before you jog. Easy and controlled, no forcing.",
-      "items": [
-        {
-          "id": "wed16-swing",
-          "name": "Leg swings",
-          "detail": "10 per leg",
-          "cue": "Hold a wall or pole, swing front to back, let the range grow slowly.",
-          "figure": "march"
+          "id": "sun20-march",
+          "name": "Marching in place",
+          "detail": "1 min",
+          "cue": "Easy. Swing your arms.",
+          "figure": "march",
+          "durationSec": 60
         },
         {
-          "id": "wed16-sweep",
-          "name": "Walking hamstring sweeps",
-          "detail": "8 per leg",
-          "cue": "Heel forward, toes up, hinge and sweep your hands down past the shin.",
-          "figure": "sl-rdl"
-        },
-        {
-          "id": "wed16-bridge",
+          "id": "sun20-bridge-wu",
           "name": "Glute bridges",
-          "detail": "10 reps",
-          "cue": "Squeeze your glutes at the top. Strong glutes take pressure off your knees.",
+          "detail": "10 reps, no weight",
+          "cue": "Squeeze at the top.",
           "figure": "glute-bridge"
-        },
-        {
-          "id": "wed16-squat",
-          "name": "Bodyweight squats",
-          "detail": "10 reps",
-          "cue": "No weights. Knees track over your toes, sit back slowly.",
-          "figure": "goblet-squat"
         }
       ]
     },
     {
-      "label": "2 \u00b7 Slow steady treadmill jog \u00b7 35 min",
+      "label": "2 \u00b7 The round \u00b7 do it 3 times",
       "color": "accent",
-      "instructions": "One easy pace the whole way. No intervals. Slow to a walk anytime your knees want it.",
+      "instructions": "Go straight through the 5 moves, rest about 1 min, repeat. About 5 min per round.",
       "items": [
         {
-          "id": "wed16-jog",
-          "name": "Slow treadmill jog",
-          "detail": "35 min \u00b7 speed 5-5.5 \u00b7 1% incline",
-          "cue": "Short, light steps. Easy enough to chat. Drop to a walk anytime.",
-          "figure": "run",
-          "durationSec": 2100
-        }
-      ]
-    },
-    {
-      "label": "3 \u00b7 Cool-down walk \u00b7 3 min",
-      "color": "mauve",
-      "items": [
-        {
-          "id": "wed16-cool",
-          "name": "Easy walk",
-          "detail": "3 min",
-          "cue": "Let your breath settle.",
-          "figure": "walk",
-          "durationSec": 180
-        }
-      ]
-    },
-    {
-      "label": "4 \u00b7 Stretch for your knees \u00b7 5 min (don't skip!)",
-      "color": "neutral",
-      "instructions": "This is what keeps your knees happy. Hold each one, no bouncing.",
-      "items": [
-        {
-          "id": "wed16-quad",
-          "name": "Quad stretch",
-          "detail": "45 sec per side",
-          "cue": "Hold a wall or tree, knees together, hips tucked.",
-          "figure": "quad-stretch",
-          "durationSec": 90
+          "id": "sun20-squat",
+          "name": "Goblet squat",
+          "detail": "15 lb \u00b7 10 reps",
+          "cue": "Hold it at your chest, sit back, knees over toes.",
+          "figure": "goblet-squat"
         },
         {
-          "id": "wed16-fold",
+          "id": "sun20-row",
+          "name": "Single-arm row",
+          "detail": "20 lb \u00b7 10 per arm",
+          "cue": "Hand on the couch, pull elbow to hip.",
+          "figure": "row"
+        },
+        {
+          "id": "sun20-hip",
+          "name": "Weighted glute bridge",
+          "detail": "20 lb on hips \u00b7 12 reps",
+          "cue": "Pause at the top. Strong glutes help your knees.",
+          "figure": "hip-thrust"
+        },
+        {
+          "id": "sun20-press",
+          "name": "Shoulder press",
+          "detail": "10 lb each \u00b7 10 reps",
+          "cue": "Ribs down, press straight up. Go to 15 lb if it feels easy.",
+          "figure": "shoulder-press"
+        },
+        {
+          "id": "sun20-bug",
+          "name": "Dead bugs",
+          "detail": "8 per side",
+          "cue": "Low back pressed into the mat, move slow.",
+          "figure": "dead-bug"
+        }
+      ]
+    },
+    {
+      "label": "3 \u00b7 Wind down for bed \u00b7 4 min",
+      "color": "mauve",
+      "instructions": "Slow breathing. Dim the lights if you can.",
+      "items": [
+        {
+          "id": "sun20-fold",
           "name": "Gentle hamstring fold",
           "detail": "1 min",
-          "cue": "Soft knees, just hang. Hamstrings were sore Monday, so go easy.",
+          "cue": "Soft knees, just hang.",
           "figure": "stretch",
           "durationSec": 60
         },
         {
-          "id": "wed16-calf",
-          "name": "Calf stretch",
+          "id": "sun20-quad",
+          "name": "Quad stretch",
           "detail": "30 sec per side",
-          "cue": "Hands on a wall, back heel down, back knee straight.",
-          "figure": "calf-stretch",
+          "cue": "Kind to your knees.",
+          "figure": "quad-stretch",
           "durationSec": 60
         },
         {
-          "id": "wed16-hip",
-          "name": "Hip flexor stretch",
-          "detail": "30 sec per side",
-          "cue": "Low lunge, tuck your hips, feel the front of the back leg.",
-          "figure": "hip-flexor-stretch",
-          "durationSec": 60
+          "id": "sun20-child",
+          "name": "Child's pose breathing",
+          "detail": "2 min",
+          "cue": "Long slow exhales. You're done.",
+          "figure": "childs-pose",
+          "durationSec": 120
         }
       ]
     }
