@@ -1,93 +1,68 @@
 {
   "date": "2026-12-21",
-  "title": "Monday: easy jog + arms & core video",
-  "subtitle": "~55 min \u00b7 warm-up, 15-min easy jog, 30-min Madeline Raskin video, stretch",
+  "title": "Monday: quick standing arms",
+  "subtitle": "~10 min \u00b7 2-3 rounds of 4 moves, standing or seated",
   "feeling": "Awake, steady and strong to start the week.",
-  "note": "Easy return to running for your knees: flat, slow, short quick steps. If your knees ache at any point, switch to a brisk walk. No shame in that.",
+  "note": "Jog done, nice work! Go easy on your hamstring: stay upright, no bending forward, no hamstring stretching today. If anything pulls under your glute, stop. Ice it for 15 min, and see a doctor or PT if it bruises or hurts to walk.",
   "sections": [
     {
-      "label": "1 \u00b7 Warm-up + easy jog \u00b7 20 min",
+      "label": "Done \u00b7 easy jog",
       "color": "sage",
       "items": [
         {
-          "id": "mon21-swing",
-          "name": "Leg swings",
-          "detail": "10 per leg",
-          "cue": "Hold the rail, loose and easy.",
-          "figure": "march"
-        },
-        {
-          "id": "mon21-sweep",
-          "name": "Walking hamstring sweeps",
-          "detail": "8 per leg",
-          "cue": "Heel down, toes up, sweep the hands low.",
-          "figure": "sl-rdl"
-        },
-        {
-          "id": "mon21-bridge",
-          "name": "Glute bridges",
-          "detail": "10 reps",
-          "cue": "Squeeze at the top.",
-          "figure": "glute-bridge"
-        },
-        {
-          "id": "mon21-squat",
-          "name": "Bodyweight squats",
-          "detail": "10 reps",
-          "cue": "Sit back, knees track over toes.",
-          "figure": "goblet-squat"
-        },
-        {
           "id": "mon21-jog",
           "name": "Easy treadmill jog",
-          "detail": "speed 5-5.5 \u00b7 1% incline \u00b7 15 min",
-          "cue": "Short quick steps, conversational pace. Walk if knees ache.",
-          "figure": "run",
-          "durationSec": 900
+          "detail": "15 min",
+          "cue": "Done!",
+          "figure": "run"
         }
       ]
     },
     {
-      "label": "2 \u00b7 Arms + core video \u00b7 30 min",
+      "label": "The round \u00b7 do it 2-3 times",
       "color": "accent",
-      "instructions": "Press play and follow along. Use 15 lb for curls and presses, 10 lb for raises and flys.",
+      "instructions": "Stand tall or sit upright. Go straight through, rest 30 sec, repeat.",
       "items": [
         {
-          "id": "mon21-maddie",
-          "name": "Madeline Raskin arms + core video",
-          "detail": "30 min",
-          "cue": "Just follow her. Leave a couple reps in the tank.",
+          "id": "mon21q-curl",
+          "name": "Bicep curl",
+          "detail": "15 lb each \u00b7 10 reps",
+          "cue": "Elbows pinned, slow down.",
           "figure": "bicep-curl"
+        },
+        {
+          "id": "mon21q-press",
+          "name": "Shoulder press",
+          "detail": "15 lb each \u00b7 10 reps",
+          "cue": "Ribs down, press straight up.",
+          "figure": "shoulder-press"
+        },
+        {
+          "id": "mon21q-tri",
+          "name": "Overhead tricep extension",
+          "detail": "20 lb (one dumbbell, both hands) \u00b7 10 reps",
+          "cue": "Elbows point forward.",
+          "figure": "overhead-tricep"
+        },
+        {
+          "id": "mon21q-band",
+          "name": "Band pull-aparts",
+          "detail": "15 reps",
+          "cue": "Stand tall, squeeze your shoulder blades.",
+          "figure": "pull-apart"
         }
       ]
     },
     {
-      "label": "3 \u00b7 Quick stretch \u00b7 3 min",
+      "label": "Optional \u00b7 instead of the round",
       "color": "mauve",
       "items": [
         {
-          "id": "mon21-quad",
-          "name": "Quad stretch",
-          "detail": "30 sec per side",
-          "cue": "Gentle, kind to your knees.",
-          "figure": "quad-stretch",
-          "durationSec": 60
-        },
-        {
-          "id": "mon21-fold",
-          "name": "Hamstring fold",
-          "detail": "1 min",
-          "cue": "Soft knees, just hang.",
-          "figure": "stretch",
-          "durationSec": 60
-        },
-        {
-          "id": "mon21-child",
-          "name": "Child's pose breathing",
-          "detail": "1 min",
-          "cue": "Long exhales. Have a great day.",
-          "figure": "childs-pose",
-          "durationSec": 60
+          "id": "mon21q-video",
+          "name": "Short Madeline Raskin arms video",
+          "detail": "10-15 min",
+          "cue": "Skip any bent-over moves, stay upright.",
+          "figure": "bicep-curl"
         }
       ]
     }
