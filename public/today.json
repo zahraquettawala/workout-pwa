@@ -1,9 +1,9 @@
 {
   "date": "2026-12-21",
-  "title": "Monday: quick standing arms",
-  "subtitle": "~10 min \u00b7 2-3 rounds of 4 moves, standing or seated",
-  "feeling": "Awake, steady and strong to start the week.",
-  "note": "Jog done, nice work! Go easy on your hamstring: stay upright, no bending forward, no hamstring stretching today. If anything pulls under your glute, stop. Ice it for 15 min, and see a doctor or PT if it bruises or hurts to walk.",
+  "title": "Monday: rest day",
+  "subtitle": "Jog done \u00b7 gentle walking only for the rest of today",
+  "feeling": "Kind to your body. Resting is part of getting stronger.",
+  "note": "You got your jog in, nice work. Skip the rest of the workout today and let your hamstring and lower back settle. No stretching or lifting today. Call a doctor if you get numbness, tingling down your leg, bruising, or pain that keeps getting worse.",
   "sections": [
     {
       "label": "Done \u00b7 easy jog",
@@ -19,50 +19,22 @@
       ]
     },
     {
-      "label": "The round \u00b7 do it 2-3 times",
-      "color": "accent",
-      "instructions": "Stand tall or sit upright. Go straight through, rest 30 sec, repeat.",
-      "items": [
-        {
-          "id": "mon21q-curl",
-          "name": "Bicep curl",
-          "detail": "15 lb each \u00b7 10 reps",
-          "cue": "Elbows pinned, slow down.",
-          "figure": "bicep-curl"
-        },
-        {
-          "id": "mon21q-press",
-          "name": "Shoulder press",
-          "detail": "15 lb each \u00b7 10 reps",
-          "cue": "Ribs down, press straight up.",
-          "figure": "shoulder-press"
-        },
-        {
-          "id": "mon21q-tri",
-          "name": "Overhead tricep extension",
-          "detail": "20 lb (one dumbbell, both hands) \u00b7 10 reps",
-          "cue": "Elbows point forward.",
-          "figure": "overhead-tricep"
-        },
-        {
-          "id": "mon21q-band",
-          "name": "Band pull-aparts",
-          "detail": "15 reps",
-          "cue": "Stand tall, squeeze your shoulder blades.",
-          "figure": "pull-apart"
-        }
-      ]
-    },
-    {
-      "label": "Optional \u00b7 instead of the round",
+      "label": "Rest + recover",
       "color": "mauve",
       "items": [
         {
-          "id": "mon21q-video",
-          "name": "Short Madeline Raskin arms video",
-          "detail": "10-15 min",
-          "cue": "Skip any bent-over moves, stay upright.",
-          "figure": "bicep-curl"
+          "id": "mon21r-ice",
+          "name": "Ice the back of your thigh",
+          "detail": "15 min, cloth between ice and skin",
+          "cue": "Lie or sit comfortably. Repeat later if it helps.",
+          "figure": "childs-pose"
+        },
+        {
+          "id": "mon21r-walk",
+          "name": "Gentle walking",
+          "detail": "Short easy walks through the day",
+          "cue": "Normal pace, stop if it hurts more.",
+          "figure": "walk"
         }
       ]
     }
