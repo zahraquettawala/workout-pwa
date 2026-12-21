@@ -1,9 +1,9 @@
 {
   "date": "2026-12-21",
-  "title": "Monday: rest day",
-  "subtitle": "Jog done \u00b7 gentle walking only for the rest of today",
+  "title": "Monday: light seated arms",
+  "subtitle": "~10 min \u00b7 2 rounds of 4 moves, seated with back support",
   "feeling": "Kind to your body. Resting is part of getting stronger.",
-  "note": "You got your jog in, nice work. Skip the rest of the workout today and let your hamstring and lower back settle. No stretching or lifting today. Call a doctor if you get numbness, tingling down your leg, bruising, or pain that keeps getting worse.",
+  "note": "You got your jog in, nice work. Sit in a chair with a back, feet flat, and keep it light. Stop right away if your lower back or thigh hurts. No bending, legs or core today. Call a doctor if you get numbness, tingling down your leg, bruising, or pain that keeps getting worse.",
   "sections": [
     {
       "label": "Done \u00b7 easy jog",
@@ -15,6 +15,41 @@
           "detail": "15 min",
           "cue": "Done!",
           "figure": "run"
+        }
+      ]
+    },
+    {
+      "label": "Seated round \u00b7 do it 2 times",
+      "color": "accent",
+      "instructions": "Sit tall against the chair back. Go straight through, rest 30 sec, repeat.",
+      "items": [
+        {
+          "id": "mon21s-curl",
+          "name": "Seated bicep curl",
+          "detail": "10 lb each \u00b7 10 reps",
+          "cue": "Back on the chair, elbows pinned.",
+          "figure": "bicep-curl"
+        },
+        {
+          "id": "mon21s-press",
+          "name": "Seated shoulder press",
+          "detail": "10 lb each \u00b7 10 reps",
+          "cue": "Ribs down, back stays on the chair.",
+          "figure": "shoulder-press"
+        },
+        {
+          "id": "mon21s-tri",
+          "name": "Seated overhead tricep",
+          "detail": "10 lb (one dumbbell, both hands) \u00b7 10 reps",
+          "cue": "Elbows forward, no arching.",
+          "figure": "overhead-tricep"
+        },
+        {
+          "id": "mon21s-band",
+          "name": "Seated band pull-aparts",
+          "detail": "15 reps",
+          "cue": "Squeeze your shoulder blades.",
+          "figure": "pull-apart"
         }
       ]
     },
