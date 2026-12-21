@@ -1,28 +1,21 @@
 {
-  "date": "2026-12-20",
-  "title": "Sunday night: quick full-body lift",
-  "subtitle": "~20 min \u00b7 3 rounds of 5 moves, then a calm stretch",
-  "feeling": "Strong and calm. Wake your muscles up, then wind down for sleep.",
-  "note": "One round, repeated 3 times. Moderate effort, not max: leave 2-3 reps in the tank so you can still fall asleep. Knee-friendly, no jumping or lunges. If your meds have you feeling rough, 2 rounds is a win.",
+  "date": "2026-12-21",
+  "title": "Monday morning: arms, hips + easy walk",
+  "subtitle": "~30 min \u00b7 walk, 3 rounds of 5 moves, quick stretch",
+  "feeling": "Awake, steady and strong to start the week.",
+  "note": "Knee-friendly: no running, jumping, lunges or stairs. One round, repeated 3 times, one weight. Short on time? Do 2 rounds and skip the walk.",
   "sections": [
     {
-      "label": "1 \u00b7 Quick warm-up \u00b7 2 min",
+      "label": "1 \u00b7 Walking pad warm-up \u00b7 8 min",
       "color": "sage",
       "items": [
         {
-          "id": "sun20-march",
-          "name": "Marching in place",
-          "detail": "1 min",
-          "cue": "Easy. Swing your arms.",
-          "figure": "march",
-          "durationSec": 60
-        },
-        {
-          "id": "sun20-bridge-wu",
-          "name": "Glute bridges",
-          "detail": "10 reps, no weight",
-          "cue": "Squeeze at the top.",
-          "figure": "glute-bridge"
+          "id": "mon21-walk",
+          "name": "Easy walk",
+          "detail": "8 min \u00b7 level 2",
+          "cue": "Tall posture, swing your arms, wake up.",
+          "figure": "walk",
+          "durationSec": 480
         }
       ]
     },
@@ -32,70 +25,69 @@
       "instructions": "Go straight through the 5 moves, rest about 1 min, repeat. About 5 min per round.",
       "items": [
         {
-          "id": "sun20-squat",
-          "name": "Goblet squat",
-          "detail": "15 lb \u00b7 10 reps",
-          "cue": "Hold it at your chest, sit back, knees over toes.",
-          "figure": "goblet-squat"
+          "id": "mon21-curl",
+          "name": "Bicep curl",
+          "detail": "15 lb each \u00b7 10 reps",
+          "cue": "Elbows pinned to your sides, slow on the way down.",
+          "figure": "bicep-curl"
         },
         {
-          "id": "sun20-row",
-          "name": "Single-arm row",
-          "detail": "20 lb \u00b7 10 per arm",
-          "cue": "Hand on the couch, pull elbow to hip.",
-          "figure": "row"
+          "id": "mon21-tri",
+          "name": "Overhead tricep extension",
+          "detail": "15 lb (one dumbbell, both hands) \u00b7 10 reps",
+          "cue": "Elbows point forward, ribs down.",
+          "figure": "overhead-tricep"
         },
         {
-          "id": "sun20-hip",
-          "name": "Weighted glute bridge",
-          "detail": "20 lb on hips \u00b7 12 reps",
-          "cue": "Pause at the top. Strong glutes help your knees.",
-          "figure": "hip-thrust"
+          "id": "mon21-band",
+          "name": "Band pull-aparts",
+          "detail": "15 reps",
+          "cue": "Squeeze your shoulder blades together.",
+          "figure": "pull-apart"
         },
         {
-          "id": "sun20-press",
-          "name": "Shoulder press",
-          "detail": "10 lb each \u00b7 10 reps",
-          "cue": "Ribs down, press straight up. Go to 15 lb if it feels easy.",
-          "figure": "shoulder-press"
+          "id": "mon21-lateral",
+          "name": "Banded side steps",
+          "detail": "10 steps each way",
+          "cue": "Band above knees, soft knees, push out. Hip strength protects your knees.",
+          "figure": "lateral-walk"
         },
         {
-          "id": "sun20-bug",
-          "name": "Dead bugs",
-          "detail": "8 per side",
-          "cue": "Low back pressed into the mat, move slow.",
-          "figure": "dead-bug"
+          "id": "mon21-sideplank",
+          "name": "Side plank",
+          "detail": "20 sec per side (on your hand or knee)",
+          "cue": "Hips high, breathe.",
+          "figure": "side-plank"
         }
       ]
     },
     {
-      "label": "3 \u00b7 Wind down for bed \u00b7 4 min",
+      "label": "3 \u00b7 Quick stretch \u00b7 3 min",
       "color": "mauve",
-      "instructions": "Slow breathing. Dim the lights if you can.",
       "items": [
         {
-          "id": "sun20-fold",
-          "name": "Gentle hamstring fold",
+          "id": "mon21-quad",
+          "name": "Quad stretch",
+          "detail": "30 sec per side",
+          "cue": "Gentle, kind to your knees.",
+          "figure": "quad-stretch",
+          "durationSec": 60
+        },
+        {
+          "id": "mon21-fold",
+          "name": "Hamstring fold",
           "detail": "1 min",
           "cue": "Soft knees, just hang.",
           "figure": "stretch",
           "durationSec": 60
         },
         {
-          "id": "sun20-quad",
-          "name": "Quad stretch",
-          "detail": "30 sec per side",
-          "cue": "Kind to your knees.",
-          "figure": "quad-stretch",
-          "durationSec": 60
-        },
-        {
-          "id": "sun20-child",
+          "id": "mon21-child",
           "name": "Child's pose breathing",
-          "detail": "2 min",
-          "cue": "Long slow exhales. You're done.",
+          "detail": "1 min",
+          "cue": "Long exhales. Have a great day.",
           "figure": "childs-pose",
-          "durationSec": 120
+          "durationSec": 60
         }
       ]
     }
