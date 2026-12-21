@@ -1,20 +1,48 @@
 {
   "date": "2026-12-21",
-  "title": "Monday: incline walk + arms & core video",
-  "subtitle": "~50 min \u00b7 15-min incline walk, 30-min Madeline Raskin video, quick stretch",
+  "title": "Monday: easy jog + arms & core video",
+  "subtitle": "~55 min \u00b7 warm-up, 15-min easy jog, 30-min Madeline Raskin video, stretch",
   "feeling": "Awake, steady and strong to start the week.",
-  "note": "Knee-friendly: no running, jumping or stairs. Hold the rails lightly or not at all. If your knees ache on the incline, drop it to 8-10%.",
+  "note": "Easy return to running for your knees: flat, slow, short quick steps. If your knees ache at any point, switch to a brisk walk. No shame in that.",
   "sections": [
     {
-      "label": "1 \u00b7 Incline walk \u00b7 15 min",
+      "label": "1 \u00b7 Warm-up + easy jog \u00b7 20 min",
       "color": "sage",
       "items": [
         {
-          "id": "mon21-incline",
-          "name": "Incline treadmill walk",
-          "detail": "12% incline \u00b7 3.0 mph \u00b7 15 min",
-          "cue": "Tall posture, short steps. Lower the incline if knees ache.",
-          "figure": "walk",
+          "id": "mon21-swing",
+          "name": "Leg swings",
+          "detail": "10 per leg",
+          "cue": "Hold the rail, loose and easy.",
+          "figure": "march"
+        },
+        {
+          "id": "mon21-sweep",
+          "name": "Walking hamstring sweeps",
+          "detail": "8 per leg",
+          "cue": "Heel down, toes up, sweep the hands low.",
+          "figure": "sl-rdl"
+        },
+        {
+          "id": "mon21-bridge",
+          "name": "Glute bridges",
+          "detail": "10 reps",
+          "cue": "Squeeze at the top.",
+          "figure": "glute-bridge"
+        },
+        {
+          "id": "mon21-squat",
+          "name": "Bodyweight squats",
+          "detail": "10 reps",
+          "cue": "Sit back, knees track over toes.",
+          "figure": "goblet-squat"
+        },
+        {
+          "id": "mon21-jog",
+          "name": "Easy treadmill jog",
+          "detail": "speed 5-5.5 \u00b7 1% incline \u00b7 15 min",
+          "cue": "Short quick steps, conversational pace. Walk if knees ache.",
+          "figure": "run",
           "durationSec": 900
         }
       ]
