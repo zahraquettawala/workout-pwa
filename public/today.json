@@ -1,70 +1,35 @@
 {
   "date": "2026-12-21",
-  "title": "Monday: 12-3-30 + arms & core",
-  "subtitle": "~50 min \u00b7 incline walk, 3 rounds of 6 moves, quick stretch",
+  "title": "Monday: incline walk + arms & core video",
+  "subtitle": "~50 min \u00b7 15-min incline walk, 30-min Madeline Raskin video, quick stretch",
   "feeling": "Awake, steady and strong to start the week.",
-  "note": "Knee-friendly: no running, jumping or stairs. Hold the rails lightly or not at all. If your knees ache on the incline, drop it to 8-10% or stop early. One round of arms + core, repeated 3 times.",
+  "note": "Knee-friendly: no running, jumping or stairs. Hold the rails lightly or not at all. If your knees ache on the incline, drop it to 8-10%.",
   "sections": [
     {
-      "label": "1 \u00b7 12-3-30 \u00b7 30 min",
+      "label": "1 \u00b7 Incline walk \u00b7 15 min",
       "color": "sage",
       "items": [
         {
-          "id": "mon21-1230",
+          "id": "mon21-incline",
           "name": "Incline treadmill walk",
-          "detail": "12% incline \u00b7 3.0 mph \u00b7 30 min",
+          "detail": "12% incline \u00b7 3.0 mph \u00b7 15 min",
           "cue": "Tall posture, short steps. Lower the incline if knees ache.",
           "figure": "walk",
-          "durationSec": 1800
+          "durationSec": 900
         }
       ]
     },
     {
-      "label": "2 \u00b7 The round \u00b7 do it 3 times",
+      "label": "2 \u00b7 Arms + core video \u00b7 30 min",
       "color": "accent",
-      "instructions": "Go straight through the 6 moves, rest about 1 min, repeat. About 6 min per round.",
+      "instructions": "Press play and follow along. Use 15 lb for curls and presses, 10 lb for raises and flys.",
       "items": [
         {
-          "id": "mon21-curl",
-          "name": "Bicep curl",
-          "detail": "15 lb each \u00b7 10 reps",
-          "cue": "Elbows pinned, slow on the way down.",
+          "id": "mon21-maddie",
+          "name": "Madeline Raskin arms + core video",
+          "detail": "30 min",
+          "cue": "Just follow her. Leave a couple reps in the tank.",
           "figure": "bicep-curl"
-        },
-        {
-          "id": "mon21-tri",
-          "name": "Overhead tricep extension",
-          "detail": "20 lb (one dumbbell, both hands) \u00b7 10 reps",
-          "cue": "Elbows point forward, ribs down.",
-          "figure": "overhead-tricep"
-        },
-        {
-          "id": "mon21-press",
-          "name": "Shoulder press",
-          "detail": "15 lb each \u00b7 10 reps",
-          "cue": "Ribs down, press straight up.",
-          "figure": "shoulder-press"
-        },
-        {
-          "id": "mon21-fly",
-          "name": "Bent-over reverse fly",
-          "detail": "10 lb each \u00b7 12 reps",
-          "cue": "Hinge forward, squeeze shoulder blades.",
-          "figure": "pull-apart"
-        },
-        {
-          "id": "mon21-bike",
-          "name": "Bicycles",
-          "detail": "10 per side",
-          "cue": "Slow, elbow toward the opposite knee.",
-          "figure": "bicycle"
-        },
-        {
-          "id": "mon21-sideplank",
-          "name": "Side plank",
-          "detail": "20 sec per side (on your hand or knee)",
-          "cue": "Hips high, breathe.",
-          "figure": "side-plank"
         }
       ]
     },
