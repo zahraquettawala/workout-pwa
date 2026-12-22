@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import ItemTimer, { type Segment } from './ItemTimer';
-import MoveFigure from './MoveFigure';
+import MoveFigure, { FIGURE_NAMES } from './MoveFigure';
 
 type Intervals = {
   workSec: number;
@@ -83,6 +83,27 @@ function timerSegments(item: TodayItem): Segment[] | null {
   return secs ? [{ sec: secs }] : null;
 }
 
+// today.json is always fetched fresh, but an app left open on a phone can still be
+// running older code that lacks newly added figures. Reload once per set of missing
+// figures to pick up the new code; checkmarks live in localStorage, so they survive.
+function reloadIfOutdated(data: TodayWorkout): boolean {
+  const missing = data.sections
+    .flatMap((s) => s.items)
+    .map((i) => i.figure)
+    .filter((f): f is string => !!f && !FIGURE_NAMES.includes(f));
+  if (missing.length === 0) return false;
+  const key = 'today_reloaded_for';
+  const value = `${data.date}:${missing.join(',')}`;
+  try {
+    if (sessionStorage.getItem(key) === value) return false;
+    sessionStorage.setItem(key, value);
+  } catch {
+    return false;
+  }
+  window.location.reload();
+  return true;
+}
+
 export default function TodayView() {
   const [workout, setWorkout] = useState<TodayWorkout | null>(null);
   const [error, setError] = useState(false);
@@ -95,6 +116,7 @@ export default function TodayView() {
         return res.json();
       })
       .then((data: TodayWorkout) => {
+        if (reloadIfOutdated(data)) return;
         setWorkout(data);
         try {
           const saved = localStorage.getItem(`today_done_${data.date}`);
