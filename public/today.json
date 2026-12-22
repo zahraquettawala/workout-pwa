@@ -1,40 +1,84 @@
 {
-  "date": "2026-12-21",
-  "title": "Monday: rest day",
-  "subtitle": "Jog done \u00b7 rest and recover for the rest of today",
-  "feeling": "Kind to your body. Resting is part of getting stronger.",
-  "note": "You showed up and got your jog in. That counts. Stopping when something pulls is the smart, strong choice, and resting today helps you get back sooner. No lifting or stretching today. Call a doctor if you get numbness, tingling down your leg, bruising, or pain that keeps getting worse.",
+  "date": "2026-12-22",
+  "title": "Tuesday: arms + abs",
+  "subtitle": "~25 min \u00b7 seated arms, then slow abs on the mat",
+  "feeling": "In the mood for arms and abs. Happy birthday!",
+  "note": "If your PT told you anything different, follow that instead. Skip any ab move you feel in your low back or the back of your thigh. Not today: bicycles, leg raises, full sit-ups, running, stepper, legs or hamstring stretches. Stop and call a doctor if you get numbness, tingling or leg weakness.",
   "sections": [
     {
-      "label": "Done \u00b7 easy jog",
+      "label": "1 \u00b7 Warm-up \u00b7 1 min",
       "color": "sage",
       "items": [
         {
-          "id": "mon21-jog",
-          "name": "Easy treadmill jog",
-          "detail": "15 min",
-          "cue": "Done!",
-          "figure": "run"
+          "id": "tue22-warm",
+          "name": "Arm circles + shoulder rolls",
+          "detail": "1 min",
+          "cue": "Small circles to big, both directions, then roll your shoulders back.",
+          "figure": "arm-circles"
         }
       ]
     },
     {
-      "label": "Rest + recover",
-      "color": "mauve",
+      "label": "2 \u00b7 Arms \u00b7 do it 3 times",
+      "color": "accent",
+      "instructions": "Seated, back against the bench. Rest 45 to 60 sec between moves. If your feet don't reach the floor, rest them on a step or plates.",
       "items": [
         {
-          "id": "mon21r-ice",
-          "name": "Cold pack on the back of your thigh",
-          "detail": "15 min, cloth between ice and skin",
-          "cue": "Lie or sit comfortably. Repeat later if it helps.",
-          "figure": "childs-pose"
+          "id": "tue22-press",
+          "name": "Seated shoulder press",
+          "detail": "15 lb each hand \u00b7 10 reps",
+          "cue": "Back stays on the bench, press straight up.",
+          "figure": "seated-shoulder-press"
         },
         {
-          "id": "mon21r-walk",
-          "name": "Gentle walking",
-          "detail": "Short easy walks through the day",
-          "cue": "Normal pace, stop if it hurts more.",
-          "figure": "walk"
+          "id": "tue22-curl",
+          "name": "Seated bicep curl",
+          "detail": "15 lb each hand \u00b7 10 reps",
+          "cue": "Palms up, elbows by your sides.",
+          "figure": "seated-bicep-curl"
+        },
+        {
+          "id": "tue22-tri",
+          "name": "Seated overhead tricep",
+          "detail": "15 lb (one dumbbell, both hands) \u00b7 10 reps",
+          "cue": "Elbows point forward, no arching.",
+          "figure": "seated-overhead-tricep"
+        },
+        {
+          "id": "tue22-hammer",
+          "name": "Seated hammer curl",
+          "detail": "10 lb each hand \u00b7 10 reps",
+          "cue": "Palms face each other, slow on the way down.",
+          "figure": "seated-hammer-curl"
+        }
+      ]
+    },
+    {
+      "label": "3 \u00b7 Abs \u00b7 do it 3 times",
+      "color": "mauve",
+      "instructions": "On the mat, slow and controlled. Skip any move you feel in your low back or the back of your thigh.",
+      "items": [
+        {
+          "id": "tue22-deadbug",
+          "name": "Dead bug heel taps",
+          "detail": "8 per side",
+          "cue": "Knees stay bent. Lower one heel to tap the floor, then switch.",
+          "figure": "dead-bug-tap"
+        },
+        {
+          "id": "tue22-crunch",
+          "name": "Small crunch",
+          "detail": "10 reps",
+          "cue": "Knees bent, feet flat. Lift only your head and shoulders.",
+          "figure": "crunch"
+        },
+        {
+          "id": "tue22-side",
+          "name": "Side plank from your knees",
+          "detail": "15 sec per side",
+          "cue": "Prop up on your hand, knees down, hips lifted. Breathe.",
+          "figure": "side-plank-knees",
+          "timer": false
         }
       ]
     }

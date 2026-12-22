@@ -589,6 +589,128 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'seated-shoulder-press':
+      return (
+        <>
+          <rect x="56" y="62" width="6" height="50" rx="2" {...FURN} />
+          <rect x="56" y="110" width="42" height="6" rx="2" {...FURN} />
+          <line x1="62" y1="116" x2="62" y2="135" {...LEG} />
+          <line x1="90" y1="116" x2="90" y2="135" {...LEG} />
+          <circle cx="71" cy="70" r="9" {...m} />
+          <g {...LINE}>
+            <polyline points="70,105 70,68" />
+            <polyline points="70,105 106,105 108,133 118,133" />
+            <polyline points="70,70 88,60 86,36" />
+            <circle cx="71" cy="54" r="8" />
+          </g>
+          <rect x="76" y="31" width="20" height="7" rx="2" {...BELL} />
+        </>
+      );
+    case 'seated-bicep-curl':
+      return (
+        <>
+          <rect x="56" y="62" width="6" height="50" rx="2" {...FURN} />
+          <rect x="56" y="110" width="42" height="6" rx="2" {...FURN} />
+          <line x1="62" y1="116" x2="62" y2="135" {...LEG} />
+          <line x1="90" y1="116" x2="90" y2="135" {...LEG} />
+          <ellipse cx="76" cy="82" rx="7" ry="11" {...m} />
+          <g {...LINE}>
+            <polyline points="70,105 70,68" />
+            <polyline points="70,105 106,105 108,133 118,133" />
+            <polyline points="70,70 76,94 96,78" />
+            <circle cx="71" cy="54" r="8" />
+          </g>
+          <rect x="88" y="72" width="18" height="7" rx="2" {...BELL} />
+        </>
+      );
+    case 'seated-overhead-tricep':
+      return (
+        <>
+          <rect x="56" y="62" width="6" height="50" rx="2" {...FURN} />
+          <rect x="56" y="110" width="42" height="6" rx="2" {...FURN} />
+          <line x1="62" y1="116" x2="62" y2="135" {...LEG} />
+          <line x1="90" y1="116" x2="90" y2="135" {...LEG} />
+          <ellipse cx="78" cy="50" rx="6" ry="12" {...m} />
+          <g {...LINE}>
+            <polyline points="70,105 70,68" />
+            <polyline points="70,105 106,105 108,133 118,133" />
+            <polyline points="70,70 80,36 56,46" />
+            <circle cx="71" cy="54" r="8" />
+          </g>
+          <rect x="48" y="44" width="8" height="16" rx="2" {...BELL} />
+        </>
+      );
+    case 'seated-hammer-curl':
+      return (
+        <>
+          <rect x="56" y="62" width="6" height="50" rx="2" {...FURN} />
+          <rect x="56" y="110" width="42" height="6" rx="2" {...FURN} />
+          <line x1="62" y1="116" x2="62" y2="135" {...LEG} />
+          <line x1="90" y1="116" x2="90" y2="135" {...LEG} />
+          <ellipse cx="76" cy="82" rx="7" ry="11" {...m} />
+          <g {...LINE}>
+            <polyline points="70,105 70,68" />
+            <polyline points="70,105 106,105 108,133 118,133" />
+            <polyline points="70,70 76,94 96,78" />
+            <circle cx="71" cy="54" r="8" />
+          </g>
+          <rect x="93" y="67" width="7" height="18" rx="2" {...BELL} />
+        </>
+      );
+    case 'dead-bug-tap':
+      return (
+        <>
+          <ellipse cx="62" cy="126" rx="20" ry="7" {...m} />
+          <g {...LINE}>
+            <polyline points="44,130 82,128" />
+            <polyline points="82,128 88,94 122,98" />
+            <polyline points="82,128 108,104 122,131 130,129" />
+            <polyline points="46,130 48,96" />
+            <polyline points="50,130 58,98" />
+            <circle cx="30" cy="126" r="8" />
+          </g>
+        </>
+      );
+    case 'crunch':
+      return (
+        <>
+          <ellipse cx="68" cy="124" rx="16" ry="7" {...m} />
+          <g {...LINE}>
+            <polyline points="48,118 62,128 88,131" />
+            <polyline points="88,131 112,100 126,133 138,133" />
+            <polyline points="50,119 72,112 92,108" />
+            <circle cx="39" cy="108" r="8" />
+          </g>
+        </>
+      );
+    case 'side-plank-knees':
+      return (
+        <>
+          <ellipse cx="86" cy="106" rx="16" ry="7" transform="rotate(24 86 106)" {...m} />
+          <g {...LINE}>
+            <polyline points="54,90 96,112 124,131" />
+            <polyline points="124,131 156,131" />
+            <polyline points="54,90 52,133" />
+            <polyline points="54,90 58,54" />
+            <circle cx="42" cy="82" r="8" />
+          </g>
+        </>
+      );
+    case 'arm-circles':
+      return (
+        <>
+          <circle cx="70" cy="64" r="7" {...m} />
+          <circle cx="104" cy="64" r="7" {...m} />
+          <ellipse cx="38" cy="64" rx="8" ry="13" fill="none" stroke={color} strokeWidth="2" />
+          <ellipse cx="136" cy="64" rx="8" ry="13" fill="none" stroke={color} strokeWidth="2" />
+          <g {...LINE}>
+            <polyline points="87,64 87,100" />
+            <polyline points="75,133 87,100 99,133" />
+            <polyline points="38,64 136,64" />
+            <circle cx="87" cy="48" r="8" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -634,6 +756,14 @@ export const FIGURE_NAMES = [
   'overhead-tricep',
   'quad-stretch',
   'childs-pose',
+  'seated-shoulder-press',
+  'seated-bicep-curl',
+  'seated-overhead-tricep',
+  'seated-hammer-curl',
+  'dead-bug-tap',
+  'crunch',
+  'side-plank-knees',
+  'arm-circles',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
