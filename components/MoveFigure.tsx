@@ -848,6 +848,27 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'band-pulse':
+      return (
+        <>
+          <circle cx="70" cy="64" r="8" {...m} />
+          <circle cx="104" cy="64" r="8" {...m} />
+          <g {...LINE}>
+            <polyline points="87,62 87,100" />
+            <polyline points="75,133 87,100 99,133" />
+            <polyline points="87,64 70,64 58,82 66,76" />
+            <polyline points="87,64 104,64 116,82 108,76" />
+            <circle cx="87" cy="48" r="8" />
+          </g>
+          <ellipse cx="87" cy="76" rx="22" ry="4" fill="none" stroke={color} strokeWidth="2.5" />
+          <g fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <polyline points="48,76 30,76" />
+            <polyline points="36,71 30,76 36,81" />
+            <polyline points="126,76 144,76" />
+            <polyline points="138,71 144,76 138,81" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -908,6 +929,7 @@ export const FIGURE_NAMES = [
   'breathing',
   'shadow-boxing',
   'standing-breathing',
+  'band-pulse',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {

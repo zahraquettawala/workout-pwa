@@ -57,6 +57,13 @@
           "detail": "One 15 lb dumbbell \u00b7 12 reps",
           "cue": "Both hands on the dumbbell. Bend your elbows to lower it behind your head, then press up.",
           "figure": "overhead-tricep"
+        },
+        {
+          "id": "thu24-r1-band",
+          "name": "6. Band shoulder burner (optional)",
+          "detail": "Light loop band \u00b7 15 small pulses",
+          "cue": "Loop around your wrists, arms out in front, soft elbows. Pulse outward. Long band instead? Stand on it and do 12 lateral raises to shoulder height.",
+          "figure": "band-pulse"
         }
       ]
     },
@@ -94,6 +101,12 @@
           "name": "5. Overhead tricep",
           "detail": "One 15 lb dumbbell \u00b7 12 reps",
           "figure": "overhead-tricep"
+        },
+        {
+          "id": "thu24-r2-band",
+          "name": "6. Band shoulder burner (optional)",
+          "detail": "Light loop band \u00b7 15 small pulses",
+          "figure": "band-pulse"
         }
       ]
     },
@@ -131,6 +144,12 @@
           "name": "5. Overhead tricep",
           "detail": "One 15 lb dumbbell \u00b7 12 reps",
           "figure": "overhead-tricep"
+        },
+        {
+          "id": "thu24-r3-band",
+          "name": "6. Band shoulder burner (optional)",
+          "detail": "Light loop band \u00b7 15 small pulses",
+          "figure": "band-pulse"
         }
       ]
     },
@@ -168,6 +187,12 @@
           "name": "5. Overhead tricep",
           "detail": "One 15 lb dumbbell \u00b7 12 reps",
           "figure": "overhead-tricep"
+        },
+        {
+          "id": "thu24-r4-band",
+          "name": "6. Band shoulder burner (optional)",
+          "detail": "Light loop band \u00b7 15 small pulses",
+          "figure": "band-pulse"
         }
       ]
     },
