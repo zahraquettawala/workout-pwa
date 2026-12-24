@@ -1,66 +1,52 @@
 {
   "date": "2026-12-24",
-  "title": "Thursday: sweaty arms",
-  "subtitle": "~30 min \u00b7 all standing \u00b7 apartment gym",
-  "feeling": "You want something harder that makes you sweat.",
-  "note": "Keep your feet planted: no bouncing, squatting or bending forward. Take dumbbells from the rack or a bench, not the floor. If your hamstring tugs, slow the boxing down. Stop if it turns sharp or gets worse.",
+  "title": "Thursday: easy arms",
+  "subtitle": "~15 min \u00b7 all standing \u00b7 apartment gym",
+  "feeling": "Tired today, so this one is short and simple.",
+  "note": "Go at your own pace, and stopping after any round is fine. No squatting or bending forward. Take dumbbells from the rack or a bench, not the floor. Stop if your hamstring turns sharp or gets worse.",
   "sections": [
     {
-      "label": "Warm-up \u00b7 2 min",
+      "label": "Warm-up \u00b7 1 min",
       "color": "sage",
       "items": [
         {
           "id": "thu24-warm",
-          "name": "Arm circles + shoulder rolls",
-          "detail": "2 min",
-          "cue": "Small circles to big, both directions, then roll your shoulders back.",
+          "name": "Arm circles",
+          "detail": "1 min",
+          "cue": "Small circles to big, both directions.",
           "figure": "arm-circles"
         }
       ]
     },
     {
-      "label": "Round 1 of 4",
+      "label": "Round 1 of 3",
       "color": "accent",
-      "instructions": "Go straight from one move to the next.",
+      "instructions": "Drop to 10 lb any time you're tired.",
       "items": [
         {
-          "id": "thu24-r1-box1",
-          "name": "1. Shadow boxing",
-          "detail": "1 min fast",
-          "cue": "Feet planted, knees soft, stand tall. Quick punches from your arms and shoulders.",
-          "figure": "shadow-boxing"
-        },
-        {
           "id": "thu24-r1-press",
-          "name": "2. Shoulder press",
-          "detail": "15 lb each hand \u00b7 12 reps",
-          "cue": "Press straight up. Ribs down, no leaning back.",
+          "name": "1. Shoulder press",
+          "detail": "15 lb each hand \u00b7 10 reps",
+          "cue": "Press straight up. Ribs down, no leaning back. Drop to 10 lb if you're tired.",
           "figure": "shoulder-press"
         },
         {
-          "id": "thu24-r1-box2",
-          "name": "3. Shadow boxing",
-          "detail": "1 min fast",
-          "cue": "Same thing. Hands come back to your chin each time.",
-          "figure": "shadow-boxing"
-        },
-        {
           "id": "thu24-r1-curl",
-          "name": "4. Bicep curl",
-          "detail": "15 lb each hand \u00b7 12 reps",
-          "cue": "Elbows by your sides, no swinging.",
+          "name": "2. Bicep curl",
+          "detail": "15 lb each hand \u00b7 10 reps",
+          "cue": "Elbows by your sides, no swinging. Drop to 10 lb if you're tired.",
           "figure": "bicep-curl"
         },
         {
           "id": "thu24-r1-tri",
-          "name": "5. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 12 reps",
-          "cue": "Both hands on the dumbbell. Bend your elbows to lower it behind your head, then press up.",
+          "name": "3. Overhead tricep",
+          "detail": "One 15 lb dumbbell \u00b7 10 reps",
+          "cue": "Both hands on the dumbbell. Bend your elbows to lower it behind your head, then press up. Drop to 10 lb if you're tired.",
           "figure": "overhead-tricep"
         },
         {
           "id": "thu24-r1-band",
-          "name": "6. Band shoulder burner (optional)",
+          "name": "4. Band shoulder burner (optional)",
           "detail": "Light loop band \u00b7 15 small pulses",
           "cue": "Loop around your wrists, arms out in front, soft elbows. Pulse outward. Long band instead? Stand on it and do 12 lateral raises to shoulder height.",
           "figure": "band-pulse"
@@ -68,152 +54,64 @@
       ]
     },
     {
-      "label": "Round 2 of 4",
+      "label": "Round 2 of 3",
       "color": "mauve",
-      "instructions": "Rest 1 minute first, then go again.",
+      "instructions": "Rest 1 minute first. Drop to 10 lb if you're tired.",
       "items": [
         {
-          "id": "thu24-r2-box1",
-          "name": "1. Shadow boxing",
-          "detail": "1 min fast",
-          "figure": "shadow-boxing"
-        },
-        {
           "id": "thu24-r2-press",
-          "name": "2. Shoulder press",
-          "detail": "15 lb each hand \u00b7 12 reps",
+          "name": "1. Shoulder press",
+          "detail": "15 lb each hand \u00b7 10 reps",
           "figure": "shoulder-press"
         },
         {
-          "id": "thu24-r2-box2",
-          "name": "3. Shadow boxing",
-          "detail": "1 min fast",
-          "figure": "shadow-boxing"
-        },
-        {
           "id": "thu24-r2-curl",
-          "name": "4. Bicep curl",
-          "detail": "15 lb each hand \u00b7 12 reps",
+          "name": "2. Bicep curl",
+          "detail": "15 lb each hand \u00b7 10 reps",
           "figure": "bicep-curl"
         },
         {
           "id": "thu24-r2-tri",
-          "name": "5. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 12 reps",
+          "name": "3. Overhead tricep",
+          "detail": "One 15 lb dumbbell \u00b7 10 reps",
           "figure": "overhead-tricep"
         },
         {
           "id": "thu24-r2-band",
-          "name": "6. Band shoulder burner (optional)",
+          "name": "4. Band shoulder burner (optional)",
           "detail": "Light loop band \u00b7 15 small pulses",
           "figure": "band-pulse"
         }
       ]
     },
     {
-      "label": "Round 3 of 4",
+      "label": "Round 3 of 3",
       "color": "accent",
-      "instructions": "Rest 1 minute first, then go again.",
+      "instructions": "Rest 1 minute first. Drop to 10 lb if you're tired.",
       "items": [
         {
-          "id": "thu24-r3-box1",
-          "name": "1. Shadow boxing",
-          "detail": "1 min fast",
-          "figure": "shadow-boxing"
-        },
-        {
           "id": "thu24-r3-press",
-          "name": "2. Shoulder press",
-          "detail": "15 lb each hand \u00b7 12 reps",
+          "name": "1. Shoulder press",
+          "detail": "15 lb each hand \u00b7 10 reps",
           "figure": "shoulder-press"
         },
         {
-          "id": "thu24-r3-box2",
-          "name": "3. Shadow boxing",
-          "detail": "1 min fast",
-          "figure": "shadow-boxing"
-        },
-        {
           "id": "thu24-r3-curl",
-          "name": "4. Bicep curl",
-          "detail": "15 lb each hand \u00b7 12 reps",
+          "name": "2. Bicep curl",
+          "detail": "15 lb each hand \u00b7 10 reps",
           "figure": "bicep-curl"
         },
         {
           "id": "thu24-r3-tri",
-          "name": "5. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 12 reps",
+          "name": "3. Overhead tricep",
+          "detail": "One 15 lb dumbbell \u00b7 10 reps",
           "figure": "overhead-tricep"
         },
         {
           "id": "thu24-r3-band",
-          "name": "6. Band shoulder burner (optional)",
+          "name": "4. Band shoulder burner (optional)",
           "detail": "Light loop band \u00b7 15 small pulses",
           "figure": "band-pulse"
-        }
-      ]
-    },
-    {
-      "label": "Round 4 of 4",
-      "color": "mauve",
-      "instructions": "Rest 1 minute first, then go again.",
-      "items": [
-        {
-          "id": "thu24-r4-box1",
-          "name": "1. Shadow boxing",
-          "detail": "1 min fast",
-          "figure": "shadow-boxing"
-        },
-        {
-          "id": "thu24-r4-press",
-          "name": "2. Shoulder press",
-          "detail": "15 lb each hand \u00b7 12 reps",
-          "figure": "shoulder-press"
-        },
-        {
-          "id": "thu24-r4-box2",
-          "name": "3. Shadow boxing",
-          "detail": "1 min fast",
-          "figure": "shadow-boxing"
-        },
-        {
-          "id": "thu24-r4-curl",
-          "name": "4. Bicep curl",
-          "detail": "15 lb each hand \u00b7 12 reps",
-          "figure": "bicep-curl"
-        },
-        {
-          "id": "thu24-r4-tri",
-          "name": "5. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 12 reps",
-          "figure": "overhead-tricep"
-        },
-        {
-          "id": "thu24-r4-band",
-          "name": "6. Band shoulder burner (optional)",
-          "detail": "Light loop band \u00b7 15 small pulses",
-          "figure": "band-pulse"
-        }
-      ]
-    },
-    {
-      "label": "Finisher \u00b7 3 rounds",
-      "color": "accent",
-      "instructions": "Rest 1 minute first. The timer runs all 3 rounds for you.",
-      "items": [
-        {
-          "id": "thu24-finish",
-          "name": "All-out punches",
-          "detail": "30 sec on \u00b7 30 sec rest \u00b7 3 rounds",
-          "cue": "As fast as you can with your feet planted. Drop your arms and breathe on the rests.",
-          "figure": "shadow-boxing",
-          "intervals": {
-            "workSec": 30,
-            "restSec": 30,
-            "rounds": 3,
-            "workLabel": "Punch",
-            "restLabel": "Rest"
-          }
         }
       ]
     },
@@ -223,8 +121,8 @@
       "items": [
         {
           "id": "thu24-breathe",
-          "name": "Easy standing breathing",
-          "detail": "90 sec",
+          "name": "Slow standing breathing",
+          "detail": "1 min",
           "cue": "Stand tall, arms loose. In through your nose, long breath out.",
           "figure": "standing-breathing"
         }
