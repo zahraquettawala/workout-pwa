@@ -811,6 +811,43 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'shadow-boxing':
+      return (
+        <>
+          <circle cx="86" cy="65" r="9" {...m} />
+          <g {...LINE}>
+            <polyline points="86,62 86,100" />
+            <polyline points="72,133 86,100 100,133" />
+            <polyline points="86,65 110,63 134,61" />
+            <polyline points="86,66 97,82 105,70" />
+            <circle cx="87" cy="47" r="8" />
+          </g>
+          <circle cx="138" cy="61" r="5" fill={color} />
+          <circle cx="106" cy="68" r="5" fill={color} />
+          <g fill="none" stroke={color} strokeWidth="2" strokeLinecap="round">
+            <line x1="148" y1="61" x2="158" y2="61" />
+            <line x1="146" y1="53" x2="154" y2="48" />
+            <line x1="146" y1="69" x2="154" y2="74" />
+          </g>
+        </>
+      );
+    case 'standing-breathing':
+      return (
+        <>
+          <ellipse cx="87" cy="74" rx="11" ry="10" {...m} />
+          <g {...LINE}>
+            <polyline points="87,62 87,100" />
+            <polyline points="77,133 87,100 97,133" />
+            <polyline points="87,64 74,80 70,98" />
+            <polyline points="87,64 100,80 104,98" />
+            <circle cx="87" cy="48" r="8" />
+          </g>
+          <g fill="none" stroke={color} strokeWidth="2" strokeLinecap="round">
+            <path d="M106,44 q5,-6 10,0 t10,0" />
+            <path d="M106,54 q5,-6 10,0 t10,0" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -869,6 +906,8 @@ export const FIGURE_NAMES = [
   'incline-row',
   'incline-reverse-fly',
   'breathing',
+  'shadow-boxing',
+  'standing-breathing',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
