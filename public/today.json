@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-22",
-  "title": "Tuesday: arms + abs",
-  "subtitle": "~25 min \u00b7 seated arms, then slow abs on the mat",
-  "feeling": "In the mood for arms and abs. Happy birthday!",
-  "note": "If your PT told you anything different, follow that instead. Skip any ab move you feel in your low back or the back of your thigh. Not today: bicycles, leg raises, full sit-ups, running, stepper, legs or hamstring stretches. Stop and call a doctor if you get numbness, tingling or leg weakness.",
+  "date": "2026-12-23",
+  "title": "Wednesday: chest, upper back + abs",
+  "subtitle": "~30 min \u00b7 mat and incline bench",
+  "feeling": "In the mood for abs too. Your arms get a rest tonight.",
+  "note": "Skip anything you feel in your thigh, butt or low back, and anything your PT ruled out. Take dumbbells from the rack or a bench, not the floor. If your chest is tender, swap moves 2 and 4 for standing band pull-aparts.",
   "sections": [
     {
       "label": "1 \u00b7 Warm-up \u00b7 1 min",
       "color": "sage",
       "items": [
         {
-          "id": "tue22-warm",
+          "id": "wed23-warm",
           "name": "Arm circles + shoulder rolls",
           "detail": "1 min",
           "cue": "Small circles to big, both directions, then roll your shoulders back.",
@@ -19,66 +19,93 @@
       ]
     },
     {
-      "label": "2 \u00b7 Arms \u00b7 do it 3 times",
+      "label": "2 \u00b7 Chest + upper back \u00b7 do it 3 times",
       "color": "accent",
-      "instructions": "Seated, back against the bench. Rest 45 to 60 sec between moves. If your feet don't reach the floor, rest them on a step or plates.",
+      "instructions": "10 reps of each move. Rest about a minute between rounds.",
       "items": [
         {
-          "id": "tue22-press",
-          "name": "Seated shoulder press",
+          "id": "wed23-press",
+          "name": "1. Floor chest press",
+          "detail": "20 lb each hand \u00b7 10 reps",
+          "cue": "On a mat, knees bent. Press straight up, then lower until your upper arms touch the mat.",
+          "figure": "floor-press"
+        },
+        {
+          "id": "wed23-row",
+          "name": "2. Chest-down row",
           "detail": "15 lb each hand \u00b7 10 reps",
-          "cue": "Back stays on the bench, press straight up.",
-          "figure": "seated-shoulder-press"
+          "cue": "Chest on the incline bench. Pull your elbows back and squeeze your shoulder blades.",
+          "figure": "incline-row"
         },
         {
-          "id": "tue22-curl",
-          "name": "Seated bicep curl",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "cue": "Palms up, elbows by your sides.",
-          "figure": "seated-bicep-curl"
-        },
-        {
-          "id": "tue22-tri",
-          "name": "Seated overhead tricep",
-          "detail": "15 lb (one dumbbell, both hands) \u00b7 10 reps",
-          "cue": "Elbows point forward, no arching.",
-          "figure": "seated-overhead-tricep"
-        },
-        {
-          "id": "tue22-hammer",
-          "name": "Seated hammer curl",
+          "id": "wed23-fly",
+          "name": "3. Floor chest fly",
           "detail": "10 lb each hand \u00b7 10 reps",
-          "cue": "Palms face each other, slow on the way down.",
-          "figure": "seated-hammer-curl"
+          "cue": "Small and slow. Keep a soft bend in your elbows.",
+          "figure": "floor-fly"
+        },
+        {
+          "id": "wed23-revfly",
+          "name": "4. Chest-down reverse fly",
+          "detail": "5 lb each hand \u00b7 10 reps",
+          "cue": "Chest on the incline bench. Open your arms out to the sides, soft elbows.",
+          "figure": "incline-reverse-fly"
         }
       ]
     },
     {
-      "label": "3 \u00b7 Abs \u00b7 do it 3 times",
-      "color": "mauve",
-      "instructions": "On the mat, slow and controlled. Skip any move you feel in your low back or the back of your thigh.",
+      "label": "Swap \u00b7 only if your chest is tender",
+      "color": "neutral",
+      "instructions": "Do this in place of moves 2 and 4. Otherwise skip it.",
       "items": [
         {
-          "id": "tue22-deadbug",
+          "id": "wed23-pullapart",
+          "name": "Standing band pull-aparts",
+          "detail": "Resistance band \u00b7 10 reps",
+          "cue": "Arms straight out in front, pull the band wide, then return slowly.",
+          "figure": "pull-apart"
+        }
+      ]
+    },
+    {
+      "label": "3 \u00b7 Abs \u00b7 do it 2 times",
+      "color": "sage",
+      "instructions": "On the mat, slow and controlled. Skip any move you feel in your thigh, butt or low back.",
+      "items": [
+        {
+          "id": "wed23-deadbug",
           "name": "Dead bug heel taps",
           "detail": "8 per side",
           "cue": "Knees stay bent. Lower one heel to tap the floor, then switch.",
           "figure": "dead-bug-tap"
         },
         {
-          "id": "tue22-crunch",
+          "id": "wed23-crunch",
           "name": "Small crunch",
           "detail": "10 reps",
           "cue": "Knees bent, feet flat. Lift only your head and shoulders.",
           "figure": "crunch"
         },
         {
-          "id": "tue22-side",
+          "id": "wed23-side",
           "name": "Side plank from your knees",
           "detail": "15 sec per side",
           "cue": "Prop up on your hand, knees down, hips lifted. Breathe.",
           "figure": "side-plank-knees",
           "timer": false
+        }
+      ]
+    },
+    {
+      "label": "4 \u00b7 Finish \u00b7 1 min",
+      "color": "mauve",
+      "items": [
+        {
+          "id": "wed23-breathe",
+          "name": "Slow breathing on your back",
+          "detail": "1 min",
+          "cue": "Knees bent, feet flat. In through your nose, long breath out.",
+          "figure": "breathing"
         }
       ]
     }

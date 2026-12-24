@@ -711,6 +711,106 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'floor-press':
+      return (
+        <>
+          <ellipse cx="56" cy="123" rx="13" ry="7" {...m} />
+          <g {...LINE}>
+            <polyline points="44,130 88,131" />
+            <polyline points="88,131 112,100 126,133 138,133" />
+            <polyline points="54,129 54,82" />
+            <circle cx="31" cy="126" r="8" />
+          </g>
+          <rect x="44" y="75" width="20" height="7" rx="2" {...BELL} />
+          <g {...LINE} strokeWidth={2}>
+            <polyline points="76,104 76,82" />
+            <polyline points="71,87 76,82 81,87" />
+          </g>
+        </>
+      );
+    case 'floor-fly':
+      return (
+        <>
+          <g {...LEG} fill="none">
+            <polyline points="77,118 74,94" />
+            <polyline points="97,118 100,94" />
+          </g>
+          <circle cx="66" cy="124" r="8" {...m} />
+          <circle cx="108" cy="124" r="8" {...m} />
+          <g {...LINE}>
+            <polyline points="66,127 108,127" />
+            <polyline points="66,127 40,122 24,104" />
+            <polyline points="108,127 134,122 150,104" />
+            <circle cx="87" cy="120" r="8" />
+          </g>
+          <rect x="14" y="97" width="20" height="7" rx="2" {...BELL} />
+          <rect x="140" y="97" width="20" height="7" rx="2" {...BELL} />
+          <path d="M30,86 Q44,62 72,56" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" />
+          <path d="M144,86 Q130,62 102,56" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" />
+          <polyline points="66,51 72,56 67,62" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" />
+          <polyline points="108,51 102,56 107,62" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" />
+        </>
+      );
+    case 'incline-row':
+      return (
+        <>
+          <polygon points="62,112 114,72 119,78 67,118" {...FURN} />
+          <line x1="92" y1="98" x2="92" y2="135" {...LEG} />
+          <line x1="76" y1="135" x2="112" y2="135" {...LEG} />
+          <ellipse cx="88" cy="80" rx="18" ry="7" transform="rotate(-38 88 80)" {...m} />
+          <g {...LINE}>
+            <polyline points="108,68 60,106" />
+            <polyline points="60,106 44,121 30,133 38,133" />
+            <polyline points="106,70 80,68 84,98" />
+            <circle cx="120" cy="58" r="8" />
+          </g>
+          <rect x="74" y="98" width="20" height="7" rx="2" {...BELL} />
+        </>
+      );
+    case 'incline-reverse-fly':
+      return (
+        <>
+          <line x1="87" y1="112" x2="87" y2="135" {...LEG} />
+          <line x1="70" y1="135" x2="104" y2="135" {...LEG} />
+          <circle cx="68" cy="72" r="9" {...m} />
+          <circle cx="106" cy="72" r="9" {...m} />
+          <g {...LINE}>
+            <polyline points="68,72 106,72" />
+            <polyline points="68,72 46,74 28,66" />
+            <polyline points="106,72 128,74 146,66" />
+            <polyline points="76,108 62,133" />
+            <polyline points="98,108 112,133" />
+          </g>
+          <rect x="72" y="70" width="30" height="44" rx="3" {...FURN} />
+          <g {...LINE}>
+            <circle cx="87" cy="58" r="8" />
+          </g>
+          <rect x="18" y="59" width="20" height="7" rx="2" {...BELL} />
+          <rect x="136" y="59" width="20" height="7" rx="2" {...BELL} />
+          <g fill="none" stroke={color} strokeWidth="2" strokeLinecap="round">
+            <path d="M54,112 Q34,102 28,82" />
+            <polyline points="24,88 28,82 34,86" />
+            <path d="M120,112 Q140,102 146,82" />
+            <polyline points="150,88 146,82 140,86" />
+          </g>
+        </>
+      );
+    case 'breathing':
+      return (
+        <>
+          <ellipse cx="68" cy="124" rx="16" ry="8" {...m} />
+          <g {...LINE}>
+            <polyline points="44,130 88,131" />
+            <polyline points="88,131 112,100 126,133 138,133" />
+            <polyline points="48,128 60,117 72,124" />
+            <circle cx="31" cy="126" r="8" />
+          </g>
+          <g fill="none" stroke={color} strokeWidth="2" strokeLinecap="round">
+            <path d="M58,102 q5,-6 10,0 t10,0" />
+            <path d="M58,90 q5,-6 10,0 t10,0" />
+          </g>
+        </>
+      );
     default:
       return null;
   }
@@ -764,6 +864,11 @@ export const FIGURE_NAMES = [
   'crunch',
   'side-plank-knees',
   'arm-circles',
+  'floor-press',
+  'floor-fly',
+  'incline-row',
+  'incline-reverse-fly',
+  'breathing',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {
