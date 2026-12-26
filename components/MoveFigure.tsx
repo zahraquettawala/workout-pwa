@@ -315,6 +315,17 @@ function Figure({ name, color }: { name: string; color: string }) {
           </g>
         </>
       );
+    case 'forearm-plank':
+      return (
+        <>
+          <ellipse cx="88" cy="118" rx="20" ry="7" transform="rotate(-7 88 118)" {...m} />
+          <g {...LINE}>
+            <polyline points="24,133 28,124 122,111" />
+            <polyline points="118,112 118,133 140,133" />
+            <circle cx="136" cy="106" r="8" />
+          </g>
+        </>
+      );
     case 'side-plank':
       return (
         <>
@@ -930,6 +941,7 @@ export const FIGURE_NAMES = [
   'shadow-boxing',
   'standing-breathing',
   'band-pulse',
+  'forearm-plank',
 ];
 
 export default function MoveFigure({ name, color }: { name: string; color: string }) {

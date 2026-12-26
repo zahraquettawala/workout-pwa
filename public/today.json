@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-24",
-  "title": "Thursday: easy arms",
-  "subtitle": "~15 min \u00b7 all standing \u00b7 apartment gym",
-  "feeling": "Tired today, so this one is short and simple.",
-  "note": "Go at your own pace, and stopping after any round is fine. No squatting or bending forward. Take dumbbells from the rack or a bench, not the floor. Stop if your hamstring turns sharp or gets worse.",
+  "date": "2026-12-26",
+  "title": "Saturday: chest, back + core",
+  "subtitle": "~30 min \u00b7 dumbbells, band and mat \u00b7 home or gym",
+  "feeling": "Working out first thing, so I feel good and focused today.",
+  "note": "Short on time? Do 3 rounds, then core. Your legs get a rest while your hamstring heals. Keep your dumbbells on a chair or bench so you don't have to bend down for them. Skip any move you feel in your hamstring, and stop if it turns sharp.",
   "sections": [
     {
       "label": "Warm-up \u00b7 1 min",
       "color": "sage",
       "items": [
         {
-          "id": "thu24-warm",
+          "id": "sat26-warm",
           "name": "Arm circles",
           "detail": "1 min",
           "cue": "Small circles to big, both directions.",
@@ -19,112 +19,227 @@
       ]
     },
     {
-      "label": "Round 1 of 3",
+      "label": "Round 1 of 5",
       "color": "accent",
-      "instructions": "Drop to 10 lb any time you're tired.",
+      "instructions": "One move after another, at your own pace.",
       "items": [
         {
-          "id": "thu24-r1-press",
-          "name": "1. Shoulder press",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "cue": "Press straight up. Ribs down, no leaning back. Drop to 10 lb if you're tired.",
-          "figure": "shoulder-press"
+          "id": "sat26-r1-press",
+          "name": "1. Floor chest press",
+          "detail": "20 lb each hand \u00b7 12 reps",
+          "cue": "On the mat, knees bent. Press straight up, then lower until your upper arms touch the mat.",
+          "figure": "floor-press"
         },
         {
-          "id": "thu24-r1-curl",
-          "name": "2. Bicep curl",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "cue": "Elbows by your sides, no swinging. Drop to 10 lb if you're tired.",
-          "figure": "bicep-curl"
+          "id": "sat26-r1-fly",
+          "name": "2. Floor chest fly",
+          "detail": "10 lb each hand \u00b7 12 reps",
+          "cue": "Small and slow, with a soft bend in your elbows.",
+          "figure": "floor-fly"
         },
         {
-          "id": "thu24-r1-tri",
-          "name": "3. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 10 reps",
-          "cue": "Both hands on the dumbbell. Bend your elbows to lower it behind your head, then press up. Drop to 10 lb if you're tired.",
-          "figure": "overhead-tricep"
+          "id": "sat26-r1-band",
+          "name": "3. Band pull-aparts",
+          "detail": "Resistance band \u00b7 15 reps",
+          "cue": "Stand tall, arms straight out. Pull the band wide and squeeze your upper back, then return slowly.",
+          "figure": "pull-apart"
         },
         {
-          "id": "thu24-r1-band",
-          "name": "4. Band shoulder burner (optional)",
-          "detail": "Light loop band \u00b7 15 small pulses",
-          "cue": "Loop around your wrists, arms out in front, soft elbows. Pulse outward. Long band instead? Stand on it and do 12 lateral raises to shoulder height.",
-          "figure": "band-pulse"
+          "id": "sat26-r1-push",
+          "name": "4. Push-ups",
+          "detail": "8 reps \u00b7 from your knees is fine",
+          "cue": "Hands a little wider than your shoulders. Body in one straight line.",
+          "figure": "pushup"
         }
       ]
     },
     {
-      "label": "Round 2 of 3",
+      "label": "Round 2 of 5",
       "color": "mauve",
-      "instructions": "Rest 1 minute first. Drop to 10 lb if you're tired.",
+      "instructions": "Rest up to 1 minute first.",
       "items": [
         {
-          "id": "thu24-r2-press",
-          "name": "1. Shoulder press",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "figure": "shoulder-press"
+          "id": "sat26-r2-press",
+          "name": "1. Floor chest press",
+          "detail": "20 lb each hand \u00b7 12 reps",
+          "figure": "floor-press"
         },
         {
-          "id": "thu24-r2-curl",
-          "name": "2. Bicep curl",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "figure": "bicep-curl"
+          "id": "sat26-r2-fly",
+          "name": "2. Floor chest fly",
+          "detail": "10 lb each hand \u00b7 12 reps",
+          "figure": "floor-fly"
         },
         {
-          "id": "thu24-r2-tri",
-          "name": "3. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 10 reps",
-          "figure": "overhead-tricep"
+          "id": "sat26-r2-band",
+          "name": "3. Band pull-aparts",
+          "detail": "Resistance band \u00b7 15 reps",
+          "figure": "pull-apart"
         },
         {
-          "id": "thu24-r2-band",
-          "name": "4. Band shoulder burner (optional)",
-          "detail": "Light loop band \u00b7 15 small pulses",
-          "figure": "band-pulse"
+          "id": "sat26-r2-push",
+          "name": "4. Push-ups",
+          "detail": "8 reps \u00b7 from your knees is fine",
+          "figure": "pushup"
         }
       ]
     },
     {
-      "label": "Round 3 of 3",
+      "label": "Round 3 of 5",
       "color": "accent",
-      "instructions": "Rest 1 minute first. Drop to 10 lb if you're tired.",
+      "instructions": "Rest up to 1 minute first.",
       "items": [
         {
-          "id": "thu24-r3-press",
-          "name": "1. Shoulder press",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "figure": "shoulder-press"
+          "id": "sat26-r3-press",
+          "name": "1. Floor chest press",
+          "detail": "20 lb each hand \u00b7 12 reps",
+          "figure": "floor-press"
         },
         {
-          "id": "thu24-r3-curl",
-          "name": "2. Bicep curl",
-          "detail": "15 lb each hand \u00b7 10 reps",
-          "figure": "bicep-curl"
+          "id": "sat26-r3-fly",
+          "name": "2. Floor chest fly",
+          "detail": "10 lb each hand \u00b7 12 reps",
+          "figure": "floor-fly"
         },
         {
-          "id": "thu24-r3-tri",
-          "name": "3. Overhead tricep",
-          "detail": "One 15 lb dumbbell \u00b7 10 reps",
-          "figure": "overhead-tricep"
+          "id": "sat26-r3-band",
+          "name": "3. Band pull-aparts",
+          "detail": "Resistance band \u00b7 15 reps",
+          "figure": "pull-apart"
         },
         {
-          "id": "thu24-r3-band",
-          "name": "4. Band shoulder burner (optional)",
-          "detail": "Light loop band \u00b7 15 small pulses",
-          "figure": "band-pulse"
+          "id": "sat26-r3-push",
+          "name": "4. Push-ups",
+          "detail": "8 reps \u00b7 from your knees is fine",
+          "figure": "pushup"
         }
       ]
     },
     {
-      "label": "Cool-down",
-      "color": "sage",
+      "label": "Round 4 of 5",
+      "color": "mauve",
+      "instructions": "Rest up to 1 minute first.",
       "items": [
         {
-          "id": "thu24-breathe",
-          "name": "Slow standing breathing",
+          "id": "sat26-r4-press",
+          "name": "1. Floor chest press",
+          "detail": "20 lb each hand \u00b7 12 reps",
+          "figure": "floor-press"
+        },
+        {
+          "id": "sat26-r4-fly",
+          "name": "2. Floor chest fly",
+          "detail": "10 lb each hand \u00b7 12 reps",
+          "figure": "floor-fly"
+        },
+        {
+          "id": "sat26-r4-band",
+          "name": "3. Band pull-aparts",
+          "detail": "Resistance band \u00b7 15 reps",
+          "figure": "pull-apart"
+        },
+        {
+          "id": "sat26-r4-push",
+          "name": "4. Push-ups",
+          "detail": "8 reps \u00b7 from your knees is fine",
+          "figure": "pushup"
+        }
+      ]
+    },
+    {
+      "label": "Round 5 of 5",
+      "color": "accent",
+      "instructions": "Rest up to 1 minute first.",
+      "items": [
+        {
+          "id": "sat26-r5-press",
+          "name": "1. Floor chest press",
+          "detail": "20 lb each hand \u00b7 12 reps",
+          "figure": "floor-press"
+        },
+        {
+          "id": "sat26-r5-fly",
+          "name": "2. Floor chest fly",
+          "detail": "10 lb each hand \u00b7 12 reps",
+          "figure": "floor-fly"
+        },
+        {
+          "id": "sat26-r5-band",
+          "name": "3. Band pull-aparts",
+          "detail": "Resistance band \u00b7 15 reps",
+          "figure": "pull-apart"
+        },
+        {
+          "id": "sat26-r5-push",
+          "name": "4. Push-ups",
+          "detail": "8 reps \u00b7 from your knees is fine",
+          "figure": "pushup"
+        }
+      ]
+    },
+    {
+      "label": "Core \u00b7 round 1 of 2",
+      "color": "sage",
+      "instructions": "On the mat, slow and controlled.",
+      "items": [
+        {
+          "id": "sat26-c1-bug",
+          "name": "1. Dead bug heel taps",
+          "detail": "8 per side",
+          "cue": "Knees stay bent. Lower one heel to tap the floor, then switch.",
+          "figure": "dead-bug-tap"
+        },
+        {
+          "id": "sat26-c1-crunch",
+          "name": "2. Small crunch",
+          "detail": "12 reps",
+          "cue": "Knees bent, feet flat. Lift only your head and shoulders.",
+          "figure": "crunch"
+        },
+        {
+          "id": "sat26-c1-plank",
+          "name": "3. Forearm plank",
+          "detail": "30 sec",
+          "cue": "Elbows under your shoulders, belly tight, keep breathing. Drop to your knees any time.",
+          "figure": "forearm-plank"
+        }
+      ]
+    },
+    {
+      "label": "Core \u00b7 round 2 of 2",
+      "color": "sage",
+      "instructions": "Last round. Take a breath first if you need it.",
+      "items": [
+        {
+          "id": "sat26-c2-bug",
+          "name": "1. Dead bug heel taps",
+          "detail": "8 per side",
+          "figure": "dead-bug-tap"
+        },
+        {
+          "id": "sat26-c2-crunch",
+          "name": "2. Small crunch",
+          "detail": "12 reps",
+          "figure": "crunch"
+        },
+        {
+          "id": "sat26-c2-plank",
+          "name": "3. Forearm plank",
+          "detail": "30 sec",
+          "figure": "forearm-plank"
+        }
+      ]
+    },
+    {
+      "label": "Finish \u00b7 1 min",
+      "color": "mauve",
+      "items": [
+        {
+          "id": "sat26-breathe",
+          "name": "Slow breathing on your back",
           "detail": "1 min",
-          "cue": "Stand tall, arms loose. In through your nose, long breath out.",
-          "figure": "standing-breathing"
+          "cue": "Knees bent, feet flat. In through your nose, long breath out.",
+          "figure": "breathing"
         }
       ]
     }
